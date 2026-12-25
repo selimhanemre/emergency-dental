@@ -4,7 +4,7 @@
 
   const I18N = {
     en: {
-      page_title: "Emergency Dental Arkansas | After-Hours Dentist, Extractions, Implants & Crowns — Little Rock, AR",
+      page_title: "Emergency Dental Arkansas | Emergency, Root Canals, Implants, Crowns & Dentures — Little Rock, AR",
       skip_link: "Skip to main content",
       status_default: "Open Evenings & Weekends",
       status_clinic_open: "Clinic Open Now",
@@ -14,14 +14,14 @@
       topbar_call_hrs: "Call / Text 8 AM – 8 PM Daily · 501-313-1616",
       brand_sub: "Little Rock, AR · After-Hours & Weekend Care",
       nav_reviews: "Reviews",
-      nav_implants: "Implants & Crowns",
+      nav_care: "Full-Service Care",
       nav_services: "Services",
       nav_clinic: "Our Clinic",
       nav_why: "Why Choose Us",
       nav_faq: "FAQ",
       nav_book: "Book Same-Day",
       hero_h1: 'Dental Emergencies<br><span class="accent">Don’t Wait for Monday</span>',
-      hero_lead: "After-hours and weekend dental care in Little Rock. When severe tooth pain or a broken tooth cannot wait for Monday, we deliver gentle same-day relief and extractions—with a clear path to lasting dental implants and custom crowns.",
+      hero_lead: "Full-service evening and weekend dental care in Little Rock. Saving your natural tooth always comes first—from urgent pain relief and root canals to crowns, implants, dentures, and gentle extractions.",
       hero_call_btn: "Call 501-313-1616",
       hero_book_btn: "Request Appointment",
       hero_note_addr: "9107 N Rodney Parham Rd Unit 5",
@@ -29,18 +29,19 @@
       pair_pain_title: "Tooth Pain",
       pair_pain_sub: "Same-day urgent exam & relief",
       pair_smile_title: "Restored Smile",
-      pair_smile_sub: "Dental implants & crowns",
+      pair_smile_sub: "Root canals, crowns & implants",
       wf_tag_emerg: "Emergency",
-      wf_tag_urgent: "Urgent",
-      wf_tag_restore: "Restoration",
-      wf_1_title: "Toothaches & Infections",
-      wf_1_desc: "Immediate relief for severe decay, swelling, and painful abscesses.",
-      wf_2_title: "Gentle Extractions",
-      wf_2_desc: "Careful tooth removal planned with your long-term replacement in mind.",
-      wf_3_title: "Dental Implants",
-      wf_3_desc: "Permanent tooth replacement built for strength, bone health, and comfort.",
-      wf_4_title: "Crowns & Repairs",
-      wf_4_desc: "Natural-looking custom crowns and fast repair for broken or lost crowns.",
+      wf_tag_save: "Save the Tooth",
+      wf_tag_urgent: "Gentle Care",
+      wf_tag_restore: "Replace",
+      wf_1_title: "Pain & Infections",
+      wf_1_desc: "Fast relief for severe toothaches, swelling, and abscesses.",
+      wf_2_title: "Root Canals & Crowns",
+      wf_2_desc: "Protect and restore natural teeth whenever possible.",
+      wf_3_title: "Implants & Dentures",
+      wf_3_desc: "Lasting single-tooth and full-smile replacement options.",
+      wf_4_title: "Extractions",
+      wf_4_desc: "Calm removal only when a tooth truly cannot be saved.",
       rev_h2: "5.0 stars across 39 real Google reviews",
       rev_lead: "Open just a couple of months in Little Rock, we have already relieved the pain of hundreds of suffering patients—earning 39 five-star reviews on Google with zero four-, three-, two-, or one-star ratings.",
       rev_plaque_meta: "39 Google Reviews · All 5-Star",
@@ -52,85 +53,42 @@
       rev_date_kloey: "Google Review · 1 week ago",
       rev_date_ogg: "Google Review · 1 month ago",
       rev_date_kay: "Google Review · 1 month ago",
-      path_h2: "From emergency extraction to a permanent tooth",
-      path_lead: "An urgent extraction solves the pain today—it does not have to leave a permanent gap. Every removal is evaluated with your future dental implant or crown in mind.",
-      step_1_label: "Step 1 · Same Day",
-      step_1_title: "Urgent Relief & Gentle Extraction",
-      step_1_desc: "When a tooth is severely infected, fractured below the gumline, or beyond saving, we numb the area thoroughly and perform a careful extraction to stop pain fast.",
-      step_1_b1: "Focused emergency exam & clear explanation first",
-      step_1_b2: "Simple, surgical, and wisdom tooth extractions",
-      step_1_b3: "Technique designed to protect surrounding jawbone",
-      step_2_label: "Step 2 · Recovery",
-      step_2_title: "Healing & Replacement Plan",
-      step_2_desc: "You leave with written aftercare and a straightforward conversation about what comes next—whether your site heals first for an implant or a neighboring tooth needs a crown.",
-      step_2_b1: "Written recovery guide & direct phone/text check-ins",
-      step_2_b2: "Clear timeline before bone shifts or teeth drift",
-      step_2_b3: "Transparent options tailored to uninsured & insured visits",
-      step_3_label: "Step 3 · Lasting",
-      step_3_title: "Dental Implants & Custom Crowns",
-      step_3_desc: "Restore natural chewing strength and a confident smile with a long-term dental implant or custom-matched crown fitted right here on evenings and weekends.",
-      step_3_b1: "Single-tooth implants that protect neighboring teeth",
-      step_3_b2: "Durable crowns for cracked, worn, or restored teeth",
-      step_3_b3: "Scheduled around work with evening & weekend visits",
-      edu_imp_t: "Dental Implant & Crown Structure",
-      edu_imp_d: "Replaces both the missing root and visible tooth so surrounding teeth stay aligned and healthy.",
-      edu_mod_t: "Clear Treatment Planning",
-      edu_mod_d: "We walk through your exact options and timeline before any procedure—never rushed or confusing.",
+      path_h2: "Relief when you need it, where you need it.",
+      path_lead: "Saving your natural tooth is always our first priority. As a full-service clinic, we walk through every option—from calming pain today to lasting repairs and replacements.",
+      prio_t: "Not every emergency needs an extraction.",
+      prio_d: "Whenever a tooth can be saved comfortably, we protect it first—and only discuss removal when it is truly the healthiest choice.",
+      prio_btn: "Explore All Services",
+      opt_rc_t: "Root Canals",
+      opt_rc_d: "Stop deep nerve pain while keeping your natural tooth.",
+      opt_crn_t: "Crowns & Repairs",
+      opt_crn_d: "Custom protection for cracked, broken, or worn teeth.",
+      opt_imp_t: "Dental Implants",
+      opt_imp_d: "Permanent root-and-tooth replacement built to last.",
+      opt_den_t: "Dentures & Partials",
+      opt_den_d: "Natural-looking full or partial smile restoration.",
+      opt_ext_t: "Gentle Extractions",
+      opt_ext_d: "Calm removal—including wisdom teeth—when needed.",
+      opt_em_t: "Same-Day Relief",
+      opt_em_d: "Fast exams for toothaches, swelling, and infections.",
+      opt_cta: "Request visit",
+      edu_imp_t: "Restoring Missing or Damaged Teeth",
+      edu_imp_d: "Crowns, implants, and dentures—tailored to your bite, budget, and timeline.",
+      edu_mod_t: "Clear Options Before We Start",
+      edu_mod_d: "We show you what is going on and walk through every option with zero pressure.",
       ub_title: "In severe pain right now? Don’t wait for Monday.",
       ub_sub: "Call or text daily 8 AM – 8 PM · Clinic open Mon–Fri 6–9 PM & Sat–Sun 8 AM–7 PM",
-      cmp_title: "After an Extraction: Compare Your Next Step",
-      cmp_tab_implant: "Dental Implant",
-      cmp_tab_crown: "Dental Crown",
-      cmp_tab_wait: "What If I Wait?",
-      cmp_lbl_best: "Best For",
-      cmp_lbl_feel: "Feel & Bite",
-      cmp_lbl_bone: "Bone Health",
-      cmp_imp_h: "Single Dental Implant + Crown",
-      cmp_imp_p: "Replaces both the missing root and visible tooth. Unlike removable dentures or bridges, an implant helps preserve jawbone density and stands independently without grinding down healthy neighboring teeth.",
-      cmp_imp_best: "Missing or extracted tooth",
-      cmp_imp_feel: "Closest to a natural tooth",
-      cmp_imp_bone: "Helps prevent jawbone loss",
-      cmp_imp_cta_note: "Already had a tooth pulled—or planning one soon? Request a no-pressure implant consultation.",
-      cmp_imp_btn: "Ask About Implants",
-      cmp_crn_h: "Custom Dental Crown",
-      cmp_crn_p: "Protects and rebuilds a natural tooth that is cracked, heavily decayed, broken, or missing an old crown. Also forms the visible, shade-matched tooth placed on top of a healed dental implant.",
-      cmp_crn_best: "Cracked tooth or implant top",
-      cmp_crn_feel: "Matched to surrounding teeth",
-      cmp_crn_bone: "Full-coverage bite protection",
-      cmp_crn_cta_note: "Lost a crown or fractured a molar? Bring the piece with you if you have it—we can advise fast.",
-      cmp_crn_btn: "Request Crown Visit",
-      cmp_wait_h: "Leaving an Empty Space Over Time",
-      cmp_wait_p: "You never have to rush the same evening you have an extraction. Still, waiting too long after healing can allow nearby teeth to tilt into the space and the jawbone underneath to gradually shrink.",
-      cmp_wait_short: "Healthy healing comes first",
-      cmp_wait_months: "Adjacent teeth may shift",
-      cmp_wait_app: "Clear timeline, zero pressure",
-      cmp_wait_cta_note: "Not sure which option fits best right now? Come in for an honest evaluation and phased plan.",
-      cmp_wait_btn: "Plan Your Care",
       srv_h2: "Emergency & restorative services",
-      srv_lead: "Select any service below to request an evening or weekend appointment in Little Rock.",
-      srv_grp_urgent: "Urgent & Emergency Care",
-      srv_badge_sameday: "Same-Day",
-      srv_grp_restore: "Implants, Crowns & Ongoing Care",
-      srv_badge_longterm: "Long-Term",
-      srv_book_link: "Book",
-      srv_1_t: "Emergency Toothache",
-      srv_1_d: "Immediate pain relief for severe toothaches caused by infection, deep decay, or nerve damage.",
-      srv_2_t: "Broken & Chipped Teeth",
-      srv_2_d: "Fast repair of cracked, broken, or chipped teeth to stop sensitivity and prevent further fracture.",
-      srv_3_t: "Dental Abscess & Infection",
-      srv_3_d: "Urgent evaluation and treatment for painful dental abscesses, gum swelling, and infections.",
-      srv_4_t: "Lost Fillings & Crowns",
-      srv_4_d: "Quick re-cementing or replacement of lost fillings and crowns to protect exposed tooth structure.",
-      srv_5_t: "Tooth Extractions (Incl. Wisdom Teeth)",
-      srv_5_d: "Gentle urgent tooth extractions performed with care to minimize discomfort and prepare for future replacement.",
-      srv_imp_t: "Dental Implants",
-      srv_imp_d: "Long-term replacement for extracted or missing teeth designed to restore natural chewing strength and protect bone.",
-      srv_crn_t: "Custom Dental Crowns",
-      srv_crn_d: "Durable, tooth-colored crowns to strengthen fractured teeth or complete your dental implant restoration.",
-      srv_post_t: "Post-Extraction Consultations",
-      srv_post_d: "Follow-up evaluations to check healing after an emergency extraction and map out your best replacement timeline.",
-      srv_6_t: "Cleanings & Exams",
-      srv_6_d: "Routine dental cleanings, exams, and preventive checkups scheduled around your busy life—including weekends.",
+      srv_lead: "Pick a category, choose from the menu, or swipe through treatments—no walls of text.",
+      srv_cat_emerg: "Urgent",
+      srv_cat_save: "Save Tooth",
+      srv_cat_replace: "Replace",
+      srv_cat_all: "All (10)",
+      srv_dd_label: "Jump to a treatment",
+      spot_lbl_best: "Best For",
+      spot_lbl_goal: "Our Priority",
+      spot_lbl_when: "Availability",
+      spot_book_btn: "Request This Visit",
+      srv_swipe_hint: "Swipe or click any card to inspect details",
       srv_disclaimer: "Same-day appointments are subject to availability. Treatment is provided when clinically appropriate. Some complex cases may require referral or additional visits.",
       care_h2: "Real care by attentive hands",
       care_lead: "When you walk in with throbbing tooth pain, you want honest answers and gentle treatment—not a rushed sales pitch.",
@@ -154,14 +112,14 @@
       why_2_d: "No hidden fees. Competitive rates and flexible payment options designed for uninsured patients.",
       why_3_t: "Same-Day Emergency Access",
       why_3_d: "Call or text 501-313-1616 between 8 AM and 8 PM any day and we will work to see you as quickly as possible.",
-      why_4_t: "Continuity From Relief to Implants",
-      why_4_d: "From your emergency extraction to your follow-up dental implant or custom crown, continue care in one familiar Little Rock clinic.",
+      why_4_t: "Save First, Full-Service Care",
+      why_4_d: "Root canals, crowns, implants, dentures, and gentle extractions—all under one Little Rock roof.",
       faq_h2: "Common questions",
       faq_lead: "Straightforward answers about emergency visits, tooth extractions, dental implants, crowns, and scheduling in Little Rock.",
       faq_1_q: "Do I need an appointment for a dental emergency in Little Rock?",
       faq_1_a: "Calling or texting 501-313-1616 during our scheduling hours (Monday–Sunday, 8:00 AM–8:00 PM) is the fastest way to secure a same-day slot and help us prepare for your situation. Same-day visits depend on daily availability.",
-      faq_2_q: "What happens if I need a tooth extracted—can I get a dental implant later?",
-      faq_2_a: "Yes. Every emergency extraction is evaluated with long-term tooth replacement in mind. After stopping your pain and ensuring proper healing, we walk you through dental implant or crown options tailored to your needs and schedule.",
+      faq_2_q: "Do I always need an extraction, or can you save my tooth?",
+      faq_2_a: "Saving your natural tooth is always our first priority. Depending on your exam, we may recommend a root canal, crown, or repair. When a tooth cannot be saved, we handle gentle removal and walk you through implants or dentures.",
       faq_3_q: "What is the difference between Call Hours and Clinic Treatment Hours?",
       faq_3_a: "Our phone and text scheduling line is open Monday through Sunday from 8:00 AM to 8:00 PM so you can book before evening or weekend clinic hours begin. In-office treatment hours are Monday–Friday from 6:00 PM to 9:00 PM, and Saturday–Sunday from 8:00 AM to 7:00 PM. Please call for holiday hours.",
       faq_4_q: "How much does an emergency extraction, implant, or crown cost without insurance?",
@@ -189,8 +147,10 @@
       f_service: "Type of Service",
       opt_select: "Select a service…",
       opt_toothache: "Emergency Toothache",
+      opt_root_canal: "Root Canal Therapy",
       opt_extraction: "Tooth Extraction",
       opt_implant: "Dental Implant Consultation",
+      opt_dentures: "Dentures & Partials",
       opt_crown: "Dental Crown",
       opt_broken: "Broken / Chipped Tooth",
       opt_abscess: "Dental Abscess / Infection",
@@ -219,7 +179,7 @@
       err_phone: "Please enter a valid 10-digit phone number.",
       err_email: "Please enter a valid email address.",
       err_service: "Please select the type of service.",
-      ft_desc: "Affordable after-hours and emergency dental care for Little Rock, AR—offering gentle extractions, dental implants, and custom crowns when you need us most.",
+      ft_desc: "Full-service after-hours and weekend dental care in Little Rock, AR—relief, root canals, crowns, implants, dentures, and gentle extractions.",
       ft_links: "Quick Links",
       ft_book: "Book Appointment",
       ft_contact: "Contact & Hours",
@@ -231,7 +191,7 @@
       dock_book: "Book Visit"
     },
     es: {
-      page_title: "Emergency Dental Arkansas | Dentista de Emergencia, Extracciones, Implantes y Coronas — Little Rock, AR",
+      page_title: "Emergency Dental Arkansas | Emergencias, Endodoncias, Implantes, Coronas y Prótesis — Little Rock, AR",
       skip_link: "Saltar al contenido principal",
       status_default: "Abierto Tardes y Fines de Semana",
       status_clinic_open: "Clínica Abierta Ahora",
@@ -241,14 +201,14 @@
       topbar_call_hrs: "Llame / Texto 8 AM – 8 PM Diario · 501-313-1616",
       brand_sub: "Little Rock, AR · Tardes y Fines de Semana",
       nav_reviews: "Reseñas",
-      nav_implants: "Implantes y Coronas",
+      nav_care: "Atención Integral",
       nav_services: "Servicios",
       nav_clinic: "Nuestra Clínica",
       nav_why: "Por Qué Elegirnos",
       nav_faq: "Preguntas",
       nav_book: "Agendar Hoy",
       hero_h1: 'Emergencias Dentales<br><span class="accent">No Espere Hasta el Lunes</span>',
-      hero_lead: "Atención dental fuera de horario y fines de semana en Little Rock. Cuando un dolor fuerte o un diente roto no puede esperar al lunes, ofrecemos alivio y extracciones suaves el mismo día, con un plan claro hacia implantes dentales y coronas.",
+      hero_lead: "Atención dental integral en tardes y fines de semana en Little Rock. Salvar su diente natural siempre es primero—desde alivio rápido y endodoncias hasta coronas, implantes, prótesis y extracciones suaves.",
       hero_call_btn: "Llamar 501-313-1616",
       hero_book_btn: "Solicitar Cita",
       hero_note_addr: "9107 N Rodney Parham Rd Unit 5",
@@ -256,18 +216,19 @@
       pair_pain_title: "Dolor Dental",
       pair_pain_sub: "Examen urgente y alivio hoy",
       pair_smile_title: "Sonrisa Restaurada",
-      pair_smile_sub: "Implantes dentales y coronas",
+      pair_smile_sub: "Endodoncias, coronas e implantes",
       wf_tag_emerg: "Emergencia",
-      wf_tag_urgent: "Urgente",
-      wf_tag_restore: "Restauración",
+      wf_tag_save: "Salvar el Diente",
+      wf_tag_urgent: "Trato Suave",
+      wf_tag_restore: "Reemplazo",
       wf_1_title: "Dolores e Infecciones",
-      wf_1_desc: "Alivio inmediato para caries severa, inflamación y abscesos dolorosos.",
-      wf_2_title: "Extracciones Suaves",
-      wf_2_desc: "Extracción cuidadosa planificada pensando en su futuro reemplazo dental.",
-      wf_3_title: "Implantes Dentales",
-      wf_3_desc: "Reemplazo permanente hecho para brindar fuerza, salud ósea y comodidad.",
-      wf_4_title: "Coronas y Reparaciones",
-      wf_4_desc: "Coronas de aspecto natural y reparación rápida de piezas rotas o caídas.",
+      wf_1_desc: "Alivio rápido para dolor fuerte, inflamación y abscesos.",
+      wf_2_title: "Endodoncias y Coronas",
+      wf_2_desc: "Protegemos y restauramos su diente natural cuando es posible.",
+      wf_3_title: "Implantes y Prótesis",
+      wf_3_desc: "Opciones duraderas para uno o varios dientes faltantes.",
+      wf_4_title: "Extracciones",
+      wf_4_desc: "Extracción cuidadosa solo cuando no se puede salvar.",
       rev_h2: "5.0 estrellas en 39 reseñas reales de Google",
       rev_lead: "Con solo un par de meses abiertos en Little Rock, ya hemos aliviado el dolor de cientos de pacientes que sufrían—logrando 39 reseñas de cinco estrellas en Google y cero calificaciones bajas.",
       rev_plaque_meta: "39 Reseñas en Google · Todas de 5",
@@ -279,85 +240,42 @@
       rev_date_kloey: "Reseña de Google · Hace 1 semana",
       rev_date_ogg: "Reseña de Google · Hace 1 mes",
       rev_date_kay: "Reseña de Google · Hace 1 mes",
-      path_h2: "De la extracción de emergencia a un diente permanente",
-      path_lead: "Una extracción urgente detiene el dolor hoy, pero no tiene que dejar un espacio para siempre. Cada extracción se evalúa pensando en su futuro implante o corona.",
-      step_1_label: "Paso 1 · Mismo Día",
-      step_1_title: "Alivio Urgente y Extracción Suave",
-      step_1_desc: "Cuando un diente está muy infectado o fracturado, anestesiamos cuidadosamente el área y realizamos una extracción precisa para detener el dolor rápido.",
-      step_1_b1: "Examen de emergencia y explicación clara antes de empezar",
-      step_1_b2: "Extracciones simples, quirúrgicas y de muelas del juicio",
-      step_1_b3: "Técnica enfocada en proteger el hueso circundante",
-      step_2_label: "Paso 2 · Recuperación",
-      step_2_title: "Cicatrización y Plan de Reemplazo",
-      step_2_desc: "Se va con instrucciones escritas y una conversación honesta sobre los próximos pasos: ya sea preparar el área para un implante o proteger un diente con corona.",
-      step_2_b1: "Guía escrita y seguimiento directo por teléfono o texto",
-      step_2_b2: "Cronograma claro antes de que los dientes se muevan",
-      step_2_b3: "Opciones transparentes con o sin seguro dental",
-      step_3_label: "Paso 3 · Duradero",
-      step_3_title: "Implantes Dentales y Coronas",
-      step_3_desc: "Recupere la fuerza para masticar y su confianza con un implante dental duradero o una corona hecha a medida, aquí mismo en tardes y fines de semana.",
-      step_3_b1: "Implantes individuales que protegen los dientes vecinos",
-      step_3_b2: "Coronas resistentes para dientes fracturados o implantes",
-      step_3_b3: "Citas que se adaptan a su horario laboral",
-      edu_imp_t: "Estructura de Implante y Corona",
-      edu_imp_d: "Reemplaza tanto la raíz como el diente visible para mantener alineados los dientes vecinos.",
-      edu_mod_t: "Planificación Clara del Tratamiento",
-      edu_mod_d: "Le explicamos cada opción y su cronograma antes de cualquier procedimiento, sin prisas.",
+      path_h2: "Alivio cuando lo necesita, donde lo necesita.",
+      path_lead: "Salvar su diente natural siempre es nuestra prioridad. Como clínica integral, revisamos cada opción—desde calmar el dolor hoy hasta reparaciones y reemplazos duraderos.",
+      prio_t: "No toda emergencia requiere una extracción.",
+      prio_d: "Siempre que un diente pueda salvarse cómodamente, lo protegemos primero—y solo hablamos de extraerlo si es realmente la mejor opción.",
+      prio_btn: "Ver Todos los Servicios",
+      opt_rc_t: "Endodoncias",
+      opt_rc_d: "Detenga el dolor nervioso conservando su diente natural.",
+      opt_crn_t: "Coronas y Reparaciones",
+      opt_crn_d: "Protección a medida para dientes rotos o desgastados.",
+      opt_imp_t: "Implantes Dentales",
+      opt_imp_d: "Reemplazo permanente de raíz y diente hecho para durar.",
+      opt_den_t: "Prótesis y Parciales",
+      opt_den_d: "Restauración cómoda y natural para su sonrisa.",
+      opt_ext_t: "Extracciones Suaves",
+      opt_ext_d: "Retiro cuidadoso—incluyendo muelas del juicio—cuando hace falta.",
+      opt_em_t: "Alivio el Mismo Día",
+      opt_em_d: "Exámenes rápidos para dolor, inflamación e infecciones.",
+      opt_cta: "Solicitar cita",
+      edu_imp_t: "Restauración de Dientes Dañados o Faltantes",
+      edu_imp_d: "Coronas, implantes y prótesis adaptadas a su mordida, presupuesto y tiempos.",
+      edu_mod_t: "Opciones Claras Antes de Empezar",
+      edu_mod_d: "Le mostramos qué ocurre y revisamos cada alternativa sin presiones.",
       ub_title: "¿Con dolor fuerte ahora? No espere hasta el lunes.",
       ub_sub: "Llame o texto diario 8 AM – 8 PM · Clínica Lun–Vie 6–9 PM y Sáb–Dom 8 AM–7 PM",
-      cmp_title: "Después de una Extracción: Compare Su Siguiente Paso",
-      cmp_tab_implant: "Implante Dental",
-      cmp_tab_crown: "Corona Dental",
-      cmp_tab_wait: "¿Y Si Espero?",
-      cmp_lbl_best: "Ideal Para",
-      cmp_lbl_feel: "Sensación",
-      cmp_lbl_bone: "Salud Ósea",
-      cmp_imp_h: "Implante Dental Individual + Corona",
-      cmp_imp_p: "Reemplaza tanto la raíz perdida como el diente visible. A diferencia de prótesis removibles o puentes, un implante ayuda a conservar el hueso sin desgastar dientes vecinos sanos.",
-      cmp_imp_best: "Diente extraído o faltante",
-      cmp_imp_feel: "Lo más cercano a un diente natural",
-      cmp_imp_bone: "Ayuda a evitar pérdida de hueso",
-      cmp_imp_cta_note: "¿Ya le extrajeron un diente o lo necesita pronto? Solicite una consulta sin presión.",
-      cmp_imp_btn: "Consultar Implantes",
-      cmp_crn_h: "Corona Dental a Medida",
-      cmp_crn_p: "Protege y reconstruye un diente natural agrietado, con caries profunda o sin corona. También forma la pieza visible sobre un implante dental ya cicatrizado.",
-      cmp_crn_best: "Diente roto o sobre implante",
-      cmp_crn_feel: "Igualada al color de sus dientes",
-      cmp_crn_bone: "Protección completa al masticar",
-      cmp_crn_cta_note: "¿Perdió una corona o se rompió una muela? Traiga la pieza si la tiene.",
-      cmp_crn_btn: "Solicitar Corona",
-      cmp_wait_h: "Dejar un Espacio Vacío Con el Tiempo",
-      cmp_wait_p: "Nunca tiene que apurarse la misma noche de su extracción. Sin embargo, esperar demasiado puede hacer que los dientes vecinos se inclinen y el hueso disminuya gradualmente.",
-      cmp_wait_short: "Primero sanar bien",
-      cmp_wait_months: "Los dientes vecinos se mueven",
-      cmp_wait_app: "Plan claro, sin presiones",
-      cmp_wait_cta_note: "¿No está seguro qué opción le conviene? Venga a una evaluación honesta.",
-      cmp_wait_btn: "Planear Mi Cuidado",
       srv_h2: "Servicios de emergencia y restauración",
-      srv_lead: "Seleccione cualquier servicio para solicitar una cita en la tarde o fin de semana en Little Rock.",
-      srv_grp_urgent: "Atención Urgente y Emergencias",
-      srv_badge_sameday: "Mismo Día",
-      srv_grp_restore: "Implantes, Coronas y Cuidado",
-      srv_badge_longterm: "Largo Plazo",
-      srv_book_link: "Pedir",
-      srv_1_t: "Dolor de Muela de Emergencia",
-      srv_1_d: "Alivio rápido para dolor intenso por infección, caries profunda o daño nervioso.",
-      srv_2_t: "Dientes Rotos o Astillados",
-      srv_2_d: "Reparación rápida de dientes fracturados para detener la sensibilidad y evitar más daño.",
-      srv_3_t: "Absceso e Infección Dental",
-      srv_3_d: "Evaluación y tratamiento urgente para abscesos dolorosos e inflamación de encías.",
-      srv_4_t: "Empastes y Coronas Caídas",
-      srv_4_d: "Re-cementado o reemplazo rápido para proteger el diente expuesto.",
-      srv_5_t: "Extracciones (Incl. Muelas del Juicio)",
-      srv_5_d: "Extracciones cuidadosas para aliviar el dolor y preparar el área para un futuro implante.",
-      srv_imp_t: "Implantes Dentales",
-      srv_imp_d: "Reemplazo duradero para dientes extraídos o faltantes que protege el hueso y la mordida.",
-      srv_crn_t: "Coronas Dentales a Medida",
-      srv_crn_d: "Coronas resistentes del color del diente para piezas fracturadas o sobre implantes.",
-      srv_post_t: "Consultas Post-Extracción",
-      srv_post_d: "Seguimiento de cicatrización después de una extracción y plan claro de reemplazo.",
-      srv_6_t: "Limpiezas y Exámenes",
-      srv_6_d: "Limpiezas de rutina y revisiones preventivas en tardes y fines de semana.",
+      srv_lead: "Elija una categoría, use el menú o deslice las tarjetas—sin textos largos.",
+      srv_cat_emerg: "Urgente",
+      srv_cat_save: "Salvar",
+      srv_cat_replace: "Reemplazar",
+      srv_cat_all: "Todos (10)",
+      srv_dd_label: "Ir a un tratamiento",
+      spot_lbl_best: "Ideal Para",
+      spot_lbl_goal: "Nuestra Prioridad",
+      spot_lbl_when: "Disponibilidad",
+      spot_book_btn: "Solicitar Esta Cita",
+      srv_swipe_hint: "Deslice o toque cualquier tarjeta para ver detalles",
       srv_disclaimer: "Las citas el mismo día están sujetas a disponibilidad. El tratamiento se brinda cuando es clínicamente apropiado. Algunos casos complejos pueden requerir referencia o visitas adicionales.",
       care_h2: "Atención real con manos cuidadosas",
       care_lead: "Cuando llega con un dolor fuerte, busca respuestas honestas y un trato amable, no ventas apresuradas.",
@@ -381,14 +299,14 @@
       why_2_d: "Sin cargos ocultos. Tarifas competitivas y opciones de pago para pacientes sin seguro.",
       why_3_t: "Acceso el Mismo Día",
       why_3_d: "Llame o envíe texto al 501-313-1616 de 8 AM a 8 PM cualquier día para agendar rápido.",
-      why_4_t: "Del Alivio al Implante",
-      why_4_d: "Desde su extracción urgente hasta su implante o corona, continúe en la misma clínica.",
+      why_4_t: "Primero Salvar, Clínica Integral",
+      why_4_d: "Endodoncias, coronas, implantes, prótesis y extracciones suaves en un mismo lugar en Little Rock.",
       faq_h2: "Preguntas frecuentes",
       faq_lead: "Respuestas claras sobre emergencias, extracciones, implantes dentales, coronas y horarios en Little Rock.",
       faq_1_q: "¿Necesito cita para una emergencia dental en Little Rock?",
       faq_1_a: "Llamar o enviar texto al 501-313-1616 en horario de programación (lunes a domingo, 8:00 AM–8:00 PM) es la forma más rápida de apartar un espacio el mismo día según disponibilidad.",
-      faq_2_q: "Si necesito una extracción, ¿puedo ponerme un implante dental después?",
-      faq_2_a: "Sí. Evaluamos cada extracción pensando en el reemplazo futuro. Después de aliviar el dolor y sanar correctamente, revisamos opciones de implantes o coronas adaptadas a usted.",
+      faq_2_q: "¿Siempre necesito una extracción o pueden salvar mi diente?",
+      faq_2_a: "Salvar su diente natural siempre es nuestra prioridad. Según su examen, podemos recomendar una endodoncia, corona o reparación. Cuando no se puede salvar, hacemos extracción suave y revisamos implantes o prótesis.",
       faq_3_q: "¿Cuál es la diferencia entre el horario de llamadas y el de clínica?",
       faq_3_a: "Nuestra línea de llamadas y textos abre todos los días de 8:00 AM a 8:00 PM para programar citas. La clínica atiende lunes a viernes de 6:00 PM a 9:00 PM, y sábados y domingos de 8:00 AM a 7:00 PM.",
       faq_4_q: "¿Cuánto cuesta una extracción, implante o corona sin seguro?",
@@ -416,8 +334,10 @@
       f_service: "Tipo de Servicio",
       opt_select: "Seleccione un servicio…",
       opt_toothache: "Dolor de Muela de Emergencia",
+      opt_root_canal: "Endodoncia (Root Canal)",
       opt_extraction: "Extracción Dental",
       opt_implant: "Consulta de Implante Dental",
+      opt_dentures: "Prótesis y Parciales",
       opt_crown: "Corona Dental",
       opt_broken: "Diente Roto / Astillado",
       opt_abscess: "Absceso / Infección Dental",
@@ -446,7 +366,7 @@
       err_phone: "Ingrese un número de teléfono válido de 10 dígitos.",
       err_email: "Ingrese un correo electrónico válido.",
       err_service: "Por favor seleccione un servicio.",
-      ft_desc: "Atención dental accesible fuera de horario en Little Rock, AR—extracciones suaves, implantes dentales y coronas cuando más lo necesita.",
+      ft_desc: "Atención dental integral fuera de horario en Little Rock, AR—alivio rápido, endodoncias, coronas, implantes, prótesis y extracciones suaves.",
       ft_links: "Enlaces Rápidos",
       ft_book: "Agendar Cita",
       ft_contact: "Contacto y Horarios",
@@ -464,6 +384,298 @@
     const saved = localStorage.getItem("eda_lang");
     if (saved === "es" || saved === "en") currentLang = saved;
   } catch { /* ignore storage errors */ }
+
+  /* Full-Service Explorer Data (EN / ES) */
+  const SERVICES_DATA = [
+    {
+      id: "Emergency Toothache",
+      cat: "emergency",
+      badge: { en: "Same-Day", es: "Mismo Día" },
+      title: { en: "Emergency Toothache", es: "Dolor de Muela de Emergencia" },
+      short: { en: "Fast relief for severe pain", es: "Alivio rápido para dolor intenso" },
+      desc: {
+        en: "Focused exam and fast pain relief for throbbing toothaches caused by deep decay, irritation, or infection.",
+        es: "Examen enfocado y alivio rápido para dolor intenso por caries profunda, irritación o infección."
+      },
+      best: { en: "Throbbing pain or sensitivity", es: "Dolor punzante o sensibilidad" },
+      goal: { en: "Stop pain & save the tooth", es: "Detener dolor y salvar el diente" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    },
+    {
+      id: "Dental Abscess / Infection",
+      cat: "emergency",
+      badge: { en: "Same-Day", es: "Mismo Día" },
+      title: { en: "Abscess & Infection", es: "Absceso e Infección" },
+      short: { en: "Treat swelling & pressure", es: "Tratar hinchazón y presión" },
+      desc: {
+        en: "Prompt evaluation and care for painful gum swelling, dental abscesses, and spreading tooth infections.",
+        es: "Evaluación y cuidado rápido para encías inflamadas, abscesos dolorosos e infecciones dentales."
+      },
+      best: { en: "Gum swelling or bad taste", es: "Inflamación o mal sabor" },
+      goal: { en: "Clear infection safely", es: "Controlar la infección rápido" },
+      when: { en: "Same-day priority", es: "Prioridad mismo día" }
+    },
+    {
+      id: "Broken / Chipped Tooth",
+      cat: "emergency",
+      badge: { en: "Same-Day", es: "Mismo Día" },
+      title: { en: "Broken & Chipped Tooth", es: "Diente Roto o Astillado" },
+      short: { en: "Stabilize & repair fractures", es: "Estabilizar y reparar fracturas" },
+      desc: {
+        en: "Fast repair for cracked, chipped, or fractured teeth to ease sensitivity and stop further breakage.",
+        es: "Reparación rápida para dientes agrietados o rotos, aliviando la sensibilidad y evitando mayor daño."
+      },
+      best: { en: "Sharp edges or cracks", es: "Bordes filosos o grietas" },
+      goal: { en: "Protect exposed enamel", es: "Proteger la pieza dental" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    },
+    {
+      id: "Lost Filling or Crown",
+      cat: "emergency",
+      badge: { en: "Same-Day", es: "Mismo Día" },
+      title: { en: "Lost Filling or Crown", es: "Empaste o Corona Caída" },
+      short: { en: "Quick re-cement or repair", es: "Re-cementado o reparación" },
+      desc: {
+        en: "Bring your crown if you have it—we re-cement or protect the exposed tooth fast so eating stays comfortable.",
+        es: "Traiga su corona si la tiene; la volvemos a colocar o protegemos el diente expuesto rápido."
+      },
+      best: { en: "Loose or missing crown", es: "Corona suelta o caída" },
+      goal: { en: "Shield sensitive tooth", es: "Proteger el diente sensible" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    },
+    {
+      id: "Tooth Extraction",
+      cat: "emergency",
+      badge: { en: "Gentle Care", es: "Trato Suave" },
+      title: { en: "Gentle Tooth Extraction", es: "Extracción Dental Suave" },
+      short: { en: "Incl. wisdom teeth if needed", es: "Incl. muelas del juicio" },
+      desc: {
+        en: "Recommended only when a tooth cannot be saved—thoroughly numbed for calm, gentle relief with clear aftercare.",
+        es: "Solo cuando no es posible salvar el diente—con anestesia cuidadosa e instrucciones claras de recuperación."
+      },
+      best: { en: "Non-restorable or wisdom tooth", es: "Diente sin reparación o del juicio" },
+      goal: { en: "Calm relief & bone care", es: "Alivio suave y cuidado óseo" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    },
+    {
+      id: "Root Canal Therapy",
+      cat: "save",
+      badge: { en: "Tooth-Saving", es: "Salva el Diente" },
+      title: { en: "Root Canal Therapy", es: "Endodoncia (Root Canal)" },
+      short: { en: "Save your natural tooth", es: "Conserve su diente natural" },
+      desc: {
+        en: "Removes deep infection inside the tooth to stop severe pain while letting you keep your natural tooth.",
+        es: "Elimina la infección interna para detener el dolor fuerte mientras conserva su propio diente natural."
+      },
+      best: { en: "Deep decay or nerve pain", es: "Caries profunda o dolor nervioso" },
+      goal: { en: "Keep your natural tooth", es: "Salvar el diente natural" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    },
+    {
+      id: "Dental Crown",
+      cat: "save",
+      badge: { en: "Custom Fit", es: "A Medida" },
+      title: { en: "Custom Dental Crown", es: "Corona Dental a Medida" },
+      short: { en: "Strength & natural color", es: "Fuerza y color natural" },
+      desc: {
+        en: "Shade-matched, full-coverage protection for cracked teeth, root-canal teeth, or healed dental implants.",
+        es: "Protección completa del color de sus dientes para piezas fracturadas, endodoncias o implantes."
+      },
+      best: { en: "Cracked tooth or implant top", es: "Diente roto o sobre implante" },
+      goal: { en: "Long-term bite strength", es: "Resistencia al masticar" },
+      when: { en: "Scheduled around work", es: "Horario flexible laboral" }
+    },
+    {
+      id: "Cleaning & Exam",
+      cat: "save",
+      badge: { en: "Preventive", es: "Preventivo" },
+      title: { en: "Cleanings & Exams", es: "Limpiezas y Exámenes" },
+      short: { en: "Catch issues before they hurt", es: "Prevenga antes de que duela" },
+      desc: {
+        en: "Straightforward checkups and cleanings scheduled on evenings and weekends so routine care fits real life.",
+        es: "Revisiones y limpiezas prácticas en tardes y fines de semana para mantener su sonrisa sana."
+      },
+      best: { en: "Routine checkup & prevention", es: "Chequeo y prevención" },
+      goal: { en: "Avoid future emergencies", es: "Evitar futuras urgencias" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    },
+    {
+      id: "Dental Implant Consultation",
+      cat: "replace",
+      badge: { en: "Permanent", es: "Permanente" },
+      title: { en: "Dental Implants", es: "Implantes Dentales" },
+      short: { en: "Closest feel to natural teeth", es: "Lo más cercano al natural" },
+      desc: {
+        en: "Replaces both the missing root and tooth—protecting jawbone health without grinding neighboring teeth.",
+        es: "Reemplaza la raíz y el diente perdido, cuidando el hueso sin desgastar los dientes vecinos."
+      },
+      best: { en: "Missing or extracted tooth", es: "Diente faltante o extraído" },
+      goal: { en: "Lasting root & crown", es: "Raíz y corona duraderas" },
+      when: { en: "No-pressure consult", es: "Consulta sin compromiso" }
+    },
+    {
+      id: "Dentures / Partials",
+      cat: "replace",
+      badge: { en: "Full / Partial", es: "Total / Parcial" },
+      title: { en: "Dentures & Partials", es: "Prótesis y Parciales" },
+      short: { en: "Restore multiple teeth", es: "Restaure varios dientes" },
+      desc: {
+        en: "Comfortable, natural-looking full or partial dentures designed to restore everyday chewing and confidence.",
+        es: "Prótesis totales o parciales cómodas y naturales para volver a comer y sonreír con confianza."
+      },
+      best: { en: "Several missing teeth", es: "Varios dientes faltantes" },
+      goal: { en: "Comfortable daily smile", es: "Comodidad y sonrisa natural" },
+      when: { en: "Evenings & weekends", es: "Tardes y fines de semana" }
+    }
+  ];
+
+  let activeCat = "emergency";
+  let activeServiceId = "Emergency Toothache";
+
+  const explorerTabs = Array.from(document.querySelectorAll(".explorer-tab"));
+  const explorerSelect = document.getElementById("serviceExplorerSelect");
+  const spotlightPanel = document.getElementById("explorerSpotlight");
+  const spotBadge = document.getElementById("spotBadge");
+  const spotTitle = document.getElementById("spotTitle");
+  const spotDesc = document.getElementById("spotDesc");
+  const spotBest = document.getElementById("spotBest");
+  const spotGoal = document.getElementById("spotGoal");
+  const spotWhen = document.getElementById("spotWhen");
+  const spotBookBtn = document.getElementById("spotBookBtn");
+  const serviceDeck = document.getElementById("serviceDeck");
+  const srvPrev = document.getElementById("srvPrev");
+  const srvNext = document.getElementById("srvNext");
+
+  function syncDeckArrows() {
+    if (!serviceDeck) return;
+    const maxScroll = serviceDeck.scrollWidth - serviceDeck.clientWidth;
+    if (srvPrev) srvPrev.disabled = serviceDeck.scrollLeft <= 6;
+    if (srvNext) srvNext.disabled = maxScroll <= 6 || serviceDeck.scrollLeft >= maxScroll - 6;
+  }
+
+  function renderSpotlight(id) {
+    const svc = SERVICES_DATA.find(s => s.id === id) || SERVICES_DATA[0];
+    activeServiceId = svc.id;
+    if (spotBadge) spotBadge.textContent = svc.badge[currentLang];
+    if (spotTitle) spotTitle.textContent = svc.title[currentLang];
+    if (spotDesc) spotDesc.textContent = svc.desc[currentLang];
+    if (spotBest) spotBest.textContent = svc.best[currentLang];
+    if (spotGoal) spotGoal.textContent = svc.goal[currentLang];
+    if (spotWhen) spotWhen.textContent = svc.when[currentLang];
+    if (spotBookBtn) spotBookBtn.dataset.selectService = svc.id;
+    if (explorerSelect && explorerSelect.value !== svc.id) explorerSelect.value = svc.id;
+    if (serviceDeck) {
+      serviceDeck.querySelectorAll(".service-card").forEach(btn => {
+        btn.setAttribute("aria-pressed", String(btn.dataset.serviceId === svc.id));
+      });
+    }
+  }
+
+  function renderServiceDeck(cat, focusServiceId) {
+    activeCat = cat;
+    const items = cat === "all" ? SERVICES_DATA : SERVICES_DATA.filter(s => s.cat === cat);
+
+    explorerTabs.forEach(tab => {
+      const isActive = tab.dataset.srvCat === cat;
+      tab.setAttribute("aria-selected", String(isActive));
+      tab.tabIndex = isActive ? 0 : -1;
+      if (isActive && spotlightPanel) {
+        spotlightPanel.setAttribute("aria-labelledby", tab.id);
+      }
+    });
+
+    if (serviceDeck) {
+      serviceDeck.innerHTML = "";
+      items.forEach(svc => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "service-card";
+        card.dataset.serviceId = svc.id;
+        card.setAttribute("aria-pressed", "false");
+
+        const tag = document.createElement("span");
+        tag.className = "service-card-tag";
+        tag.textContent = svc.badge[currentLang];
+
+        const title = document.createElement("strong");
+        title.textContent = svc.title[currentLang];
+
+        const short = document.createElement("span");
+        short.className = "service-card-short";
+        short.textContent = svc.short[currentLang];
+
+        card.append(tag, title, short);
+        card.addEventListener("click", () => renderSpotlight(svc.id));
+        serviceDeck.appendChild(card);
+      });
+      serviceDeck.scrollLeft = 0;
+    }
+
+    const nextId = focusServiceId && items.some(s => s.id === focusServiceId)
+      ? focusServiceId
+      : (items.some(s => s.id === activeServiceId) ? activeServiceId : items[0].id);
+    renderSpotlight(nextId);
+
+    requestAnimationFrame(() => {
+      syncDeckArrows();
+      if (focusServiceId && serviceDeck) {
+        const activeCard = serviceDeck.querySelector(`[data-service-id="${CSS.escape(nextId)}"]`);
+        activeCard?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+      }
+    });
+  }
+
+  explorerTabs.forEach((tab, idx) => {
+    tab.addEventListener("click", () => {
+      renderServiceDeck(tab.dataset.srvCat);
+      tab.scrollIntoView({ block: "nearest", inline: "nearest" });
+    });
+    tab.addEventListener("keydown", e => {
+      let nextIdx = -1;
+      if (e.key === "ArrowRight") nextIdx = (idx + 1) % explorerTabs.length;
+      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + explorerTabs.length) % explorerTabs.length;
+      else if (e.key === "Home") nextIdx = 0;
+      else if (e.key === "End") nextIdx = explorerTabs.length - 1;
+      if (nextIdx >= 0) {
+        e.preventDefault();
+        const target = explorerTabs[nextIdx];
+        target.focus();
+        renderServiceDeck(target.dataset.srvCat);
+        target.scrollIntoView({ block: "nearest", inline: "nearest" });
+      }
+    });
+  });
+
+  explorerSelect?.addEventListener("change", () => {
+    const chosenId = explorerSelect.value;
+    const svc = SERVICES_DATA.find(s => s.id === chosenId);
+    if (!svc) return;
+    if (activeCat !== "all" && activeCat !== svc.cat) {
+      renderServiceDeck(svc.cat, svc.id);
+    } else {
+      renderSpotlight(svc.id);
+      const activeCard = serviceDeck?.querySelector(`[data-service-id="${CSS.escape(svc.id)}"]`);
+      activeCard?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+    }
+  });
+
+  srvPrev?.addEventListener("click", () => {
+    serviceDeck?.scrollBy({ left: -280, behavior: "smooth" });
+  });
+  srvNext?.addEventListener("click", () => {
+    serviceDeck?.scrollBy({ left: 280, behavior: "smooth" });
+  });
+  serviceDeck?.addEventListener("scroll", syncDeckArrows, { passive: true });
+  window.addEventListener("resize", syncDeckArrows, { passive: true });
+
+  /* Explore links in hero wayfinding band jump & sync explorer */
+  document.querySelectorAll("[data-explore-service]").forEach(link => {
+    link.addEventListener("click", () => {
+      const targetId = link.dataset.exploreService;
+      const svc = SERVICES_DATA.find(s => s.id === targetId);
+      if (svc) renderServiceDeck(svc.cat, svc.id);
+    });
+  });
 
   function updateLiveStatus() {
     const pill = document.getElementById("liveStatusPill");
@@ -516,6 +728,7 @@
     document.querySelectorAll(".lang-btn").forEach(btn => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
     });
+    renderServiceDeck(activeCat, activeServiceId);
     updateLiveStatus();
     try { localStorage.setItem("eda_lang", lang); } catch { /* ignore */ }
   }
@@ -557,27 +770,30 @@
   const revPrev = document.getElementById("revPrev");
   const revNext = document.getElementById("revNext");
   const revDotsWrap = document.getElementById("reviewsDots");
+  const revStatus = document.getElementById("reviewsStatus");
 
   if (revTrack) {
     const slides = Array.from(revTrack.querySelectorAll(".review-slide"));
+    let lastSettled = 0;
+    let userScrolled = false;
+
     const dots = slides.map((_, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "rev-dot";
-      btn.setAttribute("aria-label", `Go to review ${idx + 1}`);
+      btn.setAttribute("aria-label", `Go to review ${idx + 1} of ${slides.length}`);
       btn.setAttribute("aria-current", String(idx === 0));
       btn.addEventListener("click", () => {
-        slides[idx].scrollIntoView({ behavior: "smooth", inline: "start", block: "nearest" });
+        userScrolled = true;
+        const target = slides[idx];
+        const delta = target.getBoundingClientRect().left - revTrack.getBoundingClientRect().left;
+        revTrack.scrollBy({ left: delta, behavior: "smooth" });
       });
       revDotsWrap?.appendChild(btn);
       return btn;
     });
 
-    function syncReviewsNav() {
-      const maxScroll = revTrack.scrollWidth - revTrack.clientWidth;
-      if (revPrev) revPrev.disabled = revTrack.scrollLeft <= 6;
-      if (revNext) revNext.disabled = revTrack.scrollLeft >= maxScroll - 6;
-
+    function nearestSlideIndex() {
       let activeIdx = 0;
       let bestDist = Infinity;
       const trackLeft = revTrack.getBoundingClientRect().left;
@@ -585,47 +801,75 @@
         const d = Math.abs(s.getBoundingClientRect().left - trackLeft);
         if (d < bestDist) { bestDist = d; activeIdx = i; }
       });
+      return activeIdx;
+    }
+
+    function syncReviewsNav(announce = false) {
+      const maxScroll = revTrack.scrollWidth - revTrack.clientWidth;
+      const prevWasFocused = document.activeElement === revPrev;
+      const nextWasFocused = document.activeElement === revNext;
+      if (revPrev) revPrev.disabled = revTrack.scrollLeft <= 6;
+      if (revNext) revNext.disabled = revTrack.scrollLeft >= maxScroll - 6;
+      if (prevWasFocused && revPrev?.disabled) revNext?.focus();
+      if (nextWasFocused && revNext?.disabled) revPrev?.focus();
+
+      const activeIdx = nearestSlideIndex();
       dots.forEach((dot, i) => dot.setAttribute("aria-current", String(i === activeIdx)));
+
+      if (announce && userScrolled && activeIdx !== lastSettled && revStatus) {
+        revStatus.textContent = currentLang === "es"
+          ? `Reseña ${activeIdx + 1} de ${slides.length}`
+          : `Review ${activeIdx + 1} of ${slides.length}`;
+      }
+      lastSettled = activeIdx;
     }
 
     function stepSlide(dir) {
+      userScrolled = true;
       const step = (slides[0]?.offsetWidth || 380) + 20;
       revTrack.scrollBy({ left: dir * step, behavior: "smooth" });
     }
 
     revPrev?.addEventListener("click", () => stepSlide(-1));
     revNext?.addEventListener("click", () => stepSlide(1));
-    revTrack.addEventListener("scroll", syncReviewsNav, { passive: true });
-    window.addEventListener("resize", syncReviewsNav, { passive: true });
-    syncReviewsNav();
+
+    let rafPending = false;
+    revTrack.addEventListener("scroll", () => {
+      if (!rafPending) {
+        rafPending = true;
+        requestAnimationFrame(() => {
+          rafPending = false;
+          const activeIdx = nearestSlideIndex();
+          dots.forEach((dot, i) => dot.setAttribute("aria-current", String(i === activeIdx)));
+        });
+      }
+    }, { passive: true });
+
+    if ("onscrollend" in window) {
+      revTrack.addEventListener("scrollend", () => syncReviewsNav(true), { passive: true });
+    } else {
+      let settleTimer;
+      revTrack.addEventListener("scroll", () => {
+        clearTimeout(settleTimer);
+        settleTimer = setTimeout(() => syncReviewsNav(true), 120);
+      }, { passive: true });
+    }
+    window.addEventListener("resize", () => syncReviewsNav(false), { passive: true });
+    syncReviewsNav(false);
   }
 
-  /* Post-Extraction Comparison Tabs */
-  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-  tabs.forEach(tab => {
-    tab.addEventListener("click", () => {
-      tabs.forEach(t => {
-        const active = t === tab;
-        t.setAttribute("aria-selected", String(active));
-        const panel = document.getElementById(t.getAttribute("aria-controls"));
-        if (panel) panel.hidden = !active;
-      });
-    });
-  });
-
-  /* Pre-select Service when clicking wayfinding/service rows */
+  /* Pre-select Service when clicking wayfinding/service links */
   const serviceSelect = document.getElementById("service");
-  document.querySelectorAll("[data-select-service]").forEach(link => {
-    link.addEventListener("click", () => {
-      if (!serviceSelect) return;
-      const target = link.dataset.selectService;
-      if (target) {
-        serviceSelect.value = target;
-        serviceSelect.setAttribute("aria-invalid", "false");
-        const err = document.getElementById("err-service");
-        if (err) err.textContent = "";
-      }
-    });
+  document.addEventListener("click", e => {
+    const link = e.target.closest("[data-select-service]");
+    if (!link || !serviceSelect) return;
+    const target = link.dataset.selectService;
+    if (target) {
+      serviceSelect.value = target;
+      serviceSelect.setAttribute("aria-invalid", "false");
+      const err = document.getElementById("err-service");
+      if (err) err.textContent = "";
+    }
   });
 
   /* Gallery Native <dialog> Lightbox */
