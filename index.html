@@ -288,7 +288,7 @@
       </div>
     </section>
 
-    <!-- Patient Reviews (Verified Google Maps Reviews — Deep Navy Band) -->
+    <!-- Patient Reviews (Verified Google Maps Reviews — Deep Navy Horizontal Slider) -->
     <section class="section section--navy section--reviews" id="reviews">
       <div class="container">
         <div class="reviews-header">
@@ -315,29 +315,20 @@
           </div>
         </div>
 
-        <article class="review-featured">
-          <div class="review-featured-quote">
-            <div class="star-row star-row--md" role="img" aria-label="5 out of 5 stars">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            </div>
-            <blockquote>“Highly recommended! I called for my husband and they called right back. He was having major tooth pain… update my husband got his tooth extracted he was in less then a hour he told me he didn’t fill no pain … he didn’t have even know they already removed it…until they told him…. highly recommend”</blockquote>
+        <div class="reviews-toolbar">
+          <p class="reviews-hint" data-i18n="rev_swipe_hint">Swipe or scroll to read verified patient reviews</p>
+          <div class="reviews-arrows" aria-label="Scroll reviews">
+            <button type="button" class="rev-arrow" id="revPrev" aria-label="Previous review">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="rev-arrow" id="revNext" aria-label="Next review">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
           </div>
-          <div class="review-featured-meta">
-            <img class="reviewer-avatar reviewer-avatar--lg" src="images/rev-page.png" width="160" height="160" alt="Page McDonald Google profile avatar">
-            <div>
-              <strong>Page McDonald</strong>
-              <span data-i18n="rev_src_edited">Google Review · Edited 2 months ago</span>
-              <p class="rev-orig-note" data-i18n="rev_orig_note">Verified Google Maps review</p>
-            </div>
-          </div>
-        </article>
+        </div>
 
-        <div class="reviews-grid">
-          <article class="review-cell">
+        <div class="reviews-track" id="reviewsTrack" role="region" aria-label="Patient reviews carousel" tabindex="0">
+          <article class="review-slide review-slide--featured">
             <div class="review-cell-top">
               <div class="reviewer-id">
                 <img class="reviewer-avatar" src="images/rev-jacque.png" width="160" height="160" alt="Jacque Reveile Google profile photo">
@@ -355,9 +346,31 @@
               </div>
             </div>
             <p>“I HIGHLY recommend this place!! Had severe infection and they got me in immediately and made me feel comfortable. Was definitely nervous getting my tooth pulled but they were so patient and even after the appt they were so helpful in answering any questions and listening to my concerns! They went above and beyond!! They called me after my appt just to check and see how I was doing. They are very thoughtful. Thank you so much!!”</p>
+            <span class="rev-verified" data-i18n="rev_orig_note">Verified Google Maps review</span>
           </article>
 
-          <article class="review-cell">
+          <article class="review-slide">
+            <div class="review-cell-top">
+              <div class="reviewer-id">
+                <img class="reviewer-avatar" src="images/rev-page.png" width="160" height="160" alt="Page McDonald Google profile avatar">
+                <div>
+                  <strong>Page McDonald</strong>
+                  <span data-i18n="rev_src_edited">Google Review · Edited 2 months ago</span>
+                </div>
+              </div>
+              <div class="star-row star-row--md" role="img" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+            </div>
+            <p>“Highly recommended! I called for my husband and they called right back. He was having major tooth pain… update my husband got his tooth extracted he was in less then a hour he told me he didn’t fill no pain … he didn’t have even know they already removed it…until they told him…. highly recommend”</p>
+            <span class="rev-verified" data-i18n="rev_orig_note">Verified Google Maps review</span>
+          </article>
+
+          <article class="review-slide">
             <div class="review-cell-top">
               <div class="reviewer-id">
                 <img class="reviewer-avatar" src="images/rev-ogg.png" width="160" height="160" alt="Ogg Google profile photo">
@@ -375,9 +388,10 @@
               </div>
             </div>
             <p>“Such a great, caring guy. Excellent service. Made me feel super comfortable, which is so important. Really needed emergency dental work and he was quick and willing to help and work with me in my time of need. I couldn’t thank him enough. I would recommend him to anyone needing dental care or emergency dental work.”</p>
+            <span class="rev-verified" data-i18n="rev_orig_note">Verified Google Maps review</span>
           </article>
 
-          <article class="review-cell">
+          <article class="review-slide">
             <div class="review-cell-top">
               <div class="reviewer-id">
                 <img class="reviewer-avatar" src="images/rev-kloey.png" width="160" height="160" alt="Kloey Clark Google profile avatar">
@@ -395,9 +409,10 @@
               </div>
             </div>
             <p>“He did an amazing job and made my tooth extraction experience go quickly and very smoothly! I couldn't recommend a better place to help you out! Also all of the staff are very friendly and understanding if you have kids! They even turned on my children's favorite show to keep them occupied!”</p>
+            <span class="rev-verified" data-i18n="rev_orig_note">Verified Google Maps review</span>
           </article>
 
-          <article class="review-cell">
+          <article class="review-slide">
             <div class="review-cell-top">
               <div class="reviewer-id">
                 <img class="reviewer-avatar" src="images/rev-kay.png" width="160" height="160" alt="kay mccoy Google profile avatar">
@@ -415,8 +430,11 @@
               </div>
             </div>
             <p>“I came in experiencing immense pain, and not only did he take the time to help me, but he went above and beyond… at a price we could actually afford. They do offer payment plans if you qualify, so if you’re someone who is low-income or struggling financially, please don’t let that automatically discourage you from considering this office. You will be met with dignity, tenderness, and genuine compassion.”</p>
+            <span class="rev-verified" data-i18n="rev_orig_note">Verified Google Maps review</span>
           </article>
         </div>
+
+        <div class="reviews-dots" id="reviewsDots" aria-label="Review slides"></div>
       </div>
     </section>
 

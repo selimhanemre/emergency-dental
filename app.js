@@ -45,6 +45,7 @@
       rev_lead: "Open just a couple of months in Little Rock, we have already relieved the pain of hundreds of suffering patients—earning 39 five-star reviews on Google with zero four-, three-, two-, or one-star ratings.",
       rev_plaque_meta: "39 Google Reviews · All 5-Star",
       rev_all_btn: "Read All 39 on Google Maps →",
+      rev_swipe_hint: "Swipe or scroll to read verified patient reviews",
       rev_src_edited: "Google Review · Edited 2 months ago",
       rev_orig_note: "Verified Google Maps review",
       rev_date_jacque: "Google Review · 2 weeks ago",
@@ -271,6 +272,7 @@
       rev_lead: "Con solo un par de meses abiertos en Little Rock, ya hemos aliviado el dolor de cientos de pacientes que sufrían—logrando 39 reseñas de cinco estrellas en Google y cero calificaciones bajas.",
       rev_plaque_meta: "39 Reseñas en Google · Todas de 5",
       rev_all_btn: "Ver las 39 en Google Maps →",
+      rev_swipe_hint: "Deslice o desplace para leer reseñas verificadas",
       rev_src_edited: "Reseña de Google · Editada hace 2 meses",
       rev_orig_note: "Reseña original verificada en inglés",
       rev_date_jacque: "Reseña de Google · Hace 2 semanas",
@@ -549,6 +551,54 @@
       setDrawer(false);
     }
   });
+
+  /* Reviews Horizontal Slider */
+  const revTrack = document.getElementById("reviewsTrack");
+  const revPrev = document.getElementById("revPrev");
+  const revNext = document.getElementById("revNext");
+  const revDotsWrap = document.getElementById("reviewsDots");
+
+  if (revTrack) {
+    const slides = Array.from(revTrack.querySelectorAll(".review-slide"));
+    const dots = slides.map((_, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "rev-dot";
+      btn.setAttribute("aria-label", `Go to review ${idx + 1}`);
+      btn.setAttribute("aria-current", String(idx === 0));
+      btn.addEventListener("click", () => {
+        slides[idx].scrollIntoView({ behavior: "smooth", inline: "start", block: "nearest" });
+      });
+      revDotsWrap?.appendChild(btn);
+      return btn;
+    });
+
+    function syncReviewsNav() {
+      const maxScroll = revTrack.scrollWidth - revTrack.clientWidth;
+      if (revPrev) revPrev.disabled = revTrack.scrollLeft <= 6;
+      if (revNext) revNext.disabled = revTrack.scrollLeft >= maxScroll - 6;
+
+      let activeIdx = 0;
+      let bestDist = Infinity;
+      const trackLeft = revTrack.getBoundingClientRect().left;
+      slides.forEach((s, i) => {
+        const d = Math.abs(s.getBoundingClientRect().left - trackLeft);
+        if (d < bestDist) { bestDist = d; activeIdx = i; }
+      });
+      dots.forEach((dot, i) => dot.setAttribute("aria-current", String(i === activeIdx)));
+    }
+
+    function stepSlide(dir) {
+      const step = (slides[0]?.offsetWidth || 380) + 20;
+      revTrack.scrollBy({ left: dir * step, behavior: "smooth" });
+    }
+
+    revPrev?.addEventListener("click", () => stepSlide(-1));
+    revNext?.addEventListener("click", () => stepSlide(1));
+    revTrack.addEventListener("scroll", syncReviewsNav, { passive: true });
+    window.addEventListener("resize", syncReviewsNav, { passive: true });
+    syncReviewsNav();
+  }
 
   /* Post-Extraction Comparison Tabs */
   const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
