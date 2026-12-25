@@ -1680,9 +1680,9 @@ h1, h2, h3, h4 {
    ============================================================ */
 .faq-list {
   border: 1px solid var(--rule);
-  border-top: 3px solid var(--navy-mid);
   border-radius: var(--radius-md);
   background: var(--white);
+  box-shadow: 0 4px 16px rgba(13, 27, 42, 0.05);
   overflow: hidden;
   padding: 0.25rem 0.75rem;
 }
