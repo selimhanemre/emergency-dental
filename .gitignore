@@ -1,0 +1,17 @@
+# Raw / unused clinic photos (do not publish unused WhatsApp photos publicly)
+pictures/
+assets/*
+!assets/fonts/
+
+# Local agent / preview / review artifacts
+.agent/
+.agents/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
