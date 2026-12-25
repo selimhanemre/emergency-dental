@@ -667,8 +667,8 @@ h1, h2, h3, h4 {
 }
 
 .pair-tile--smile img {
-  object-position: center 35%;
-  filter: saturate(1.06) brightness(1.02);
+  object-position: center 14%;
+  filter: saturate(1.05) brightness(1.02);
 }
 
 .pair-tile:hover img {
@@ -778,6 +778,169 @@ h1, h2, h3, h4 {
 
 .wayfinding-item:hover .wayfinding-title {
   color: var(--red);
+}
+
+/* ============================================================
+   Google Reviews Ledger (High-Page Social Proof)
+   ============================================================ */
+.reviews-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: 1.75rem 3rem;
+  align-items: center;
+  padding-bottom: 2.25rem;
+  border-bottom: 2px solid var(--navy);
+  margin-bottom: 2rem;
+}
+
+.rating-plaque {
+  background: var(--white);
+  border: 2px solid var(--navy);
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.rating-score-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rating-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3.35rem;
+  line-height: 0.9;
+  color: var(--navy);
+}
+
+.star-row {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: #c27803;
+}
+
+.star-row svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.star-row--sm svg {
+  width: 16px;
+  height: 16px;
+}
+
+.rating-meta {
+  display: block;
+  margin-top: 0.28rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.review-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.55fr);
+  gap: 1.5rem 2.5rem;
+  align-items: center;
+  padding: 1.75rem 2rem;
+  background: var(--white);
+  border: 2px solid var(--navy);
+  margin-bottom: 1.5rem;
+}
+
+.review-featured-quote blockquote {
+  margin: 0.7rem 0 0;
+  font-size: clamp(1.06rem, 1.35vw, 1.22rem);
+  line-height: 1.52;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.review-featured-meta {
+  padding-left: 2rem;
+  border-left: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.review-featured-meta strong {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.review-featured-meta span {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.rev-orig-note {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 2px solid var(--navy);
+  border-bottom: 1px solid var(--rule);
+  background: var(--white);
+}
+
+.review-cell {
+  padding: 1.5rem 1.75rem;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.review-cell:nth-child(odd) {
+  border-right: 1px solid var(--rule);
+}
+
+.review-cell:nth-last-child(-n+2) {
+  border-bottom: 0;
+}
+
+.review-cell-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.review-cell-top strong {
+  display: block;
+  font-size: 1.04rem;
+  color: var(--navy);
+}
+
+.review-cell-top span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.review-cell p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: var(--ink-secondary);
 }
 
 /* ============================================================
@@ -1187,7 +1350,7 @@ h1, h2, h3, h4 {
   font-size: 0.94rem;
 }
 
-.office-grid {
+.office-grid--trio {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 1rem;
@@ -1195,39 +1358,21 @@ h1, h2, h3, h4 {
 
 .office-shot--wait {
   grid-column: span 5;
-  height: 280px;
+  height: 320px;
 }
 
 .office-shot--room {
   grid-column: span 4;
-  height: 280px;
+  height: 320px;
 }
 
 .office-shot--front {
   grid-column: span 3;
-  height: 280px;
+  height: 320px;
 }
 
 .office-shot--front img {
   object-position: center 42%;
-}
-
-.office-shot--action {
-  grid-column: span 6;
-  height: 390px;
-}
-
-.office-shot--action img {
-  object-position: center 10%;
-}
-
-.office-shot--smile {
-  grid-column: span 6;
-  height: 390px;
-}
-
-.office-shot--smile img {
-  object-position: center 54%;
 }
 
 /* ============================================================
@@ -1789,11 +1934,20 @@ h1, h2, h3, h4 {
    ============================================================ */
 @media (max-width: 1080px) {
   .hero-grid,
+  .reviews-header,
+  .review-featured,
   .section-head,
   .care-split,
   .why-grid,
   .book-grid {
     grid-template-columns: 1fr;
+  }
+
+  .review-featured-meta {
+    padding-left: 0;
+    padding-top: 1rem;
+    border-left: 0;
+    border-top: 1px solid var(--rule);
   }
 
   .wayfinding-grid {
@@ -1833,9 +1987,18 @@ h1, h2, h3, h4 {
 
 @media (max-width: 860px) {
   .pathway-steps,
+  .reviews-grid,
   .services-columns,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .review-cell:nth-child(odd) {
+    border-right: 0;
+  }
+
+  .review-cell:nth-last-child(2) {
+    border-bottom: 1px solid var(--rule);
   }
 
   .pathway-step {
@@ -1856,9 +2019,7 @@ h1, h2, h3, h4 {
 
   .office-shot--wait,
   .office-shot--room,
-  .office-shot--front,
-  .office-shot--action,
-  .office-shot--smile {
+  .office-shot--front {
     grid-column: span 6;
     height: 270px;
   }
@@ -1929,16 +2090,10 @@ h1, h2, h3, h4 {
 
   .office-shot--wait,
   .office-shot--room,
-  .office-shot--front,
-  .office-shot--action,
-  .office-shot--smile {
+  .office-shot--front {
     grid-column: span 12;
     height: auto;
     aspect-ratio: 4 / 3;
-  }
-
-  .office-shot--smile {
-    aspect-ratio: 4 / 5;
   }
 
   .working-pair .gallery-trigger {

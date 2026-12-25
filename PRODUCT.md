@@ -70,7 +70,8 @@ Open when regular Little Rock dentists are closed: weekday evenings (`6:00 PM â€
   - `https://images.unsplash.com/photo-1588776814546-1ffcf47267a5` (x-ray viewing)
   - `https://images.unsplash.com/photo-1600585154340-be6161a56a0c` (outdoor building photo)
 - User-requested stock pairing concept: a realistic tooth-pain photo paired next to a smiling healthy-teeth portrait to illustrate moving from urgent pain relief to a restored smile.
-- **Absences not to fabricate:** patient reviews, star ratings, dentist credentials/name, exact treatment prices, before/after clinical cases.
+- **Absences not to fabricate:** dentist credentials/name, exact treatment prices, before/after clinical cases.
+- **Verified Google Maps rating & reviews:** `5.0` stars across `39` Google reviews (all 39 five-star). Verbatim reviews pulled from the clinic's Google Maps listing (Page McDonald, Jacque Reveile, Kloey Clark, Ogg, kay mccoy).
 
 ## Product Principles
 
