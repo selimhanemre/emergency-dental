@@ -133,7 +133,7 @@
 <body>
   <a class="skip-link" href="#main" data-i18n="skip_link">Skip to main content</a>
 
-  <!-- Top Signal Hours Bar -->
+  <!-- Top Signal Bar -->
   <div class="topbar" role="region" aria-label="Clinic hours and phone">
     <div class="container topbar-inner">
       <div class="topbar-hours">
@@ -141,11 +141,11 @@
           <span class="status-dot" aria-hidden="true"></span>
           <span id="liveStatusText" data-i18n="status_default">Open Evenings &amp; Weekends</span>
         </span>
-        <span class="tnum" data-i18n="topbar_clinic_hrs">Clinic Hours: Mon–Fri 6 PM – 9 PM · Sat–Sun 8 AM – 7 PM</span>
+        <span class="tnum topbar-addr" data-i18n="topbar_addr">Little Rock, AR · 9107 N Rodney Parham Rd</span>
       </div>
       <a class="topbar-call" href="tel:5013131616">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <span data-i18n="topbar_call_hrs">Call / Text 8 AM – 8 PM Daily · 501-313-1616</span>
+        <span data-i18n="topbar_call_short">501-313-1616</span>
       </a>
     </div>
   </div>
@@ -211,22 +211,19 @@
   <main id="main">
     <!-- Hero — Enamel Wayfinding -->
     <section class="hero" id="top">
-      <div class="container">
+      <div class="container hero-container">
         <div class="hero-grid">
           <div class="hero-copy">
             <h1 class="display-h1" data-i18n-html="hero_h1">Dental Emergencies<br><span class="accent">Don’t Wait for Monday</span></h1>
-            <p class="lead" data-i18n="hero_lead">Full-service evening and weekend dental care in Little Rock. Saving your natural tooth always comes first—from urgent pain relief and root canals to crowns, implants, dentures, and gentle extractions.</p>
+            <p class="lead hero-lead" data-i18n="hero_lead">Fast, gentle evening &amp; weekend care in Little Rock. We save your natural tooth first.</p>
             <div class="hero-actions">
-              <a class="btn btn-red tnum" href="tel:5013131616">
+              <a class="btn btn-red btn-lg tnum" href="tel:5013131616">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 <span data-i18n="hero_call_btn">Call 501-313-1616</span>
               </a>
-              <a class="btn btn-outline" href="#book" data-i18n="hero_book_btn">Request Appointment</a>
+              <a class="btn btn-outline btn-lg" href="#book" data-i18n="hero_book_btn">Request Appointment</a>
             </div>
-            <div class="hero-hours-note">
-              <span><strong data-i18n="hero_note_addr">9107 N Rodney Parham Rd Unit 5</strong> · Little Rock, AR 72205</span>
-              <span data-i18n-html="hero_note_hrs">Treatment: <strong>Mon–Fri 6–9 PM</strong> · <strong>Sat–Sun 8 AM–7 PM</strong></span>
-            </div>
+            <p class="hero-trust" data-i18n-html="hero_trust"><strong>5.0 ★ Google Rating</strong> · 39 Verified Reviews · Same-Day Relief</p>
           </div>
 
           <div class="hero-pair" aria-label="From urgent tooth pain relief to a restored healthy smile">
@@ -234,7 +231,7 @@
               <img src="images/tooth-pain.jpg" width="1000" height="1500" fetchpriority="high" alt="Patient holding her aching cheek due to sudden tooth pain">
               <figcaption>
                 <strong data-i18n="pair_pain_title">Tooth Pain</strong>
-                <span data-i18n="pair_pain_sub">Same-day urgent exam &amp; relief</span>
+                <span data-i18n="pair_pain_sub">Fast relief today</span>
               </figcaption>
             </figure>
             <div class="pair-bridge" aria-hidden="true">
@@ -243,47 +240,71 @@
             <figure class="pair-tile pair-tile--smile">
               <img src="images/restored-smile.jpg" width="580" height="870" fetchpriority="high" alt="Smiling patient showing healthy natural teeth after dental care">
               <figcaption>
-                <strong data-i18n="pair_smile_title">Restored Smile</strong>
-                <span data-i18n="pair_smile_sub">Root canals, crowns &amp; implants</span>
+                <strong data-i18n="pair_smile_title">Healthy Smile</strong>
+                <span data-i18n="pair_smile_sub">Save &amp; restore</span>
               </figcaption>
             </figure>
           </div>
         </div>
 
-        <!-- 4-Column Wayfinding Index -->
+        <!-- Big Easy-to-Read Hours Strip Right Under Hero -->
+        <div class="hours-strip" role="region" aria-label="Open hours">
+          <div class="hours-cell hours-cell--status">
+            <span class="status-pill status-pill--light" id="heroStatusPill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="heroStatusText" data-i18n="status_default">Open Evenings &amp; Weekends</span>
+            </span>
+            <strong class="tnum" data-i18n="hrs_call_big">8 AM – 8 PM</strong>
+            <span data-i18n="hrs_call_lbl">Call / Text Daily</span>
+          </div>
+          <div class="hours-cell">
+            <strong class="tnum" data-i18n="hrs_wk_big">6 PM – 9 PM</strong>
+            <span data-i18n="hrs_wk_lbl">Clinic · Mon – Fri</span>
+          </div>
+          <div class="hours-cell">
+            <strong class="tnum" data-i18n="hrs_we_big">8 AM – 7 PM</strong>
+            <span data-i18n="hrs_we_lbl">Clinic · Sat – Sun</span>
+          </div>
+          <div class="hours-cell hours-cell--loc">
+            <strong data-i18n="hrs_loc_big">Rodney Parham Rd</strong>
+            <span data-i18n="hrs_loc_lbl">9107 Unit 5 · Little Rock</span>
+          </div>
+        </div>
+
+        <!-- 4 Big Symptom & Service Cards -->
         <nav class="wayfinding-band" aria-label="Quick care guide">
           <div class="wayfinding-grid">
             <a class="wayfinding-item" href="#services" data-explore-service="Emergency Toothache" data-select-service="Emergency Toothache">
-              <span class="wayfinding-tag" data-i18n="wf_tag_emerg">Emergency</span>
+              <span class="wayfinding-tag" data-i18n="wf_tag_emerg">Urgent</span>
               <span class="wayfinding-title">
-                <span data-i18n="wf_1_title">Pain &amp; Infections</span>
+                <span data-i18n="wf_1_title">Tooth Pain &amp; Abscess</span>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </span>
-              <p data-i18n="wf_1_desc">Fast relief for severe toothaches, swelling, and abscesses.</p>
+              <p data-i18n="wf_1_desc">Fast relief for severe aches &amp; swelling.</p>
+            </a>
+            <a class="wayfinding-item" href="#services" data-explore-service="Broken / Chipped Tooth" data-select-service="Broken / Chipped Tooth">
+              <span class="wayfinding-tag" data-i18n="wf_tag_repair">Same-Day</span>
+              <span class="wayfinding-title">
+                <span data-i18n="wf_2_title">Broken / Chipped Teeth</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+              <p data-i18n="wf_2_desc">Quick repair for cracks &amp; sharp edges.</p>
             </a>
             <a class="wayfinding-item" href="#services" data-explore-service="Root Canal Therapy" data-select-service="Root Canal Therapy">
-              <span class="wayfinding-tag" data-i18n="wf_tag_save">Save the Tooth</span>
+              <span class="wayfinding-tag" data-i18n="wf_tag_save">Save Tooth</span>
               <span class="wayfinding-title">
-                <span data-i18n="wf_2_title">Root Canals &amp; Crowns</span>
+                <span data-i18n="wf_3_title">Root Canals &amp; Crowns</span>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </span>
-              <p data-i18n="wf_2_desc">Protect and restore natural teeth whenever possible.</p>
+              <p data-i18n="wf_3_desc">Protect and keep your natural tooth.</p>
             </a>
             <a class="wayfinding-item" href="#services" data-explore-service="Dental Implant Consultation" data-select-service="Dental Implant Consultation">
-              <span class="wayfinding-tag" data-i18n="wf_tag_restore">Replace</span>
+              <span class="wayfinding-tag" data-i18n="wf_tag_restore">Full-Service</span>
               <span class="wayfinding-title">
-                <span data-i18n="wf_3_title">Implants &amp; Dentures</span>
+                <span data-i18n="wf_4_title">Implants &amp; Extractions</span>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </span>
-              <p data-i18n="wf_3_desc">Lasting single-tooth and full-smile replacement options.</p>
-            </a>
-            <a class="wayfinding-item" href="#services" data-explore-service="Tooth Extraction" data-select-service="Tooth Extraction">
-              <span class="wayfinding-tag" data-i18n="wf_tag_urgent">Gentle Care</span>
-              <span class="wayfinding-title">
-                <span data-i18n="wf_4_title">Extractions</span>
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-              </span>
-              <p data-i18n="wf_4_desc">Calm removal only when a tooth truly cannot be saved.</p>
+              <p data-i18n="wf_4_desc">Gentle removal &amp; lasting replacements.</p>
             </a>
           </div>
         </nav>
@@ -296,7 +317,7 @@
         <div class="reviews-header">
           <div>
             <h2 class="display-h2 display-h2--light" data-i18n="rev_h2">5.0 stars across 39 real Google reviews</h2>
-            <p class="lead lead--light" style="margin-top:0.85rem;" data-i18n="rev_lead">Open just a couple of months in Little Rock, we have already relieved the pain of hundreds of suffering patients—earning 39 five-star reviews on Google with zero four-, three-, two-, or one-star ratings.</p>
+            <p class="lead lead--light" style="margin-top:0.65rem;" data-i18n="rev_lead">Hundreds of Little Rock patients relieved—zero ratings under 5 stars.</p>
           </div>
 
           <div class="rating-plaque">
@@ -446,7 +467,7 @@
       <div class="container">
         <div class="section-head">
           <h2 class="display-h2" data-i18n="path_h2">Relief when you need it, where you need it.</h2>
-          <p class="lead" data-i18n="path_lead">Saving your natural tooth is always our first priority. As a full-service clinic, we walk through every option—from calming pain today to lasting repairs and replacements.</p>
+          <p class="lead" data-i18n="path_lead">Full-service care—saving your natural tooth always comes first.</p>
         </div>
 
         <div class="priority-callout">
@@ -455,12 +476,45 @@
           </span>
           <div>
             <strong data-i18n="prio_t">Not every emergency needs an extraction.</strong>
-            <span data-i18n="prio_d">Whenever a tooth can be saved comfortably, we protect it first—and only discuss removal when it is truly the healthiest choice.</span>
+            <span data-i18n="prio_d">If your tooth can be saved, we protect it first.</span>
           </div>
-          <a class="btn btn-outline priority-btn" href="#services" data-i18n="prio_btn">Explore All Services</a>
+          <a class="btn btn-outline priority-btn" href="#services" data-i18n="prio_btn">Compare Options</a>
         </div>
 
         <div class="options-grid" aria-label="Full-service dental options">
+          <a class="option-card" href="#book" data-select-service="Emergency Toothache">
+            <div class="option-head">
+              <span class="option-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <h3 data-i18n="opt_em_t">Toothache &amp; Pain</h3>
+            </div>
+            <p data-i18n="opt_em_d">Same-day exams &amp; fast relief.</p>
+            <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+
+          <a class="option-card" href="#book" data-select-service="Broken / Chipped Tooth">
+            <div class="option-head">
+              <span class="option-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </span>
+              <h3 data-i18n="opt_brk_t">Broken / Chipped</h3>
+            </div>
+            <p data-i18n="opt_brk_d">Fix cracks &amp; sharp edges fast.</p>
+            <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+
+          <a class="option-card" href="#book" data-select-service="Dental Abscess / Infection">
+            <div class="option-head">
+              <span class="option-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+              </span>
+              <h3 data-i18n="opt_abs_t">Swelling &amp; Abscess</h3>
+            </div>
+            <p data-i18n="opt_abs_d">Urgent care for gum infections.</p>
+            <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+
           <a class="option-card" href="#book" data-select-service="Root Canal Therapy">
             <div class="option-head">
               <span class="option-icon" aria-hidden="true">
@@ -468,7 +522,7 @@
               </span>
               <h3 data-i18n="opt_rc_t">Root Canals</h3>
             </div>
-            <p data-i18n="opt_rc_d">Stop deep nerve pain while keeping your natural tooth.</p>
+            <p data-i18n="opt_rc_d">Stop pain, keep your tooth.</p>
             <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
 
@@ -479,7 +533,7 @@
               </span>
               <h3 data-i18n="opt_crn_t">Crowns &amp; Repairs</h3>
             </div>
-            <p data-i18n="opt_crn_d">Custom protection for cracked, broken, or worn teeth.</p>
+            <p data-i18n="opt_crn_d">Protect cracked or worn teeth.</p>
             <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
 
@@ -490,7 +544,7 @@
               </span>
               <h3 data-i18n="opt_imp_t">Dental Implants</h3>
             </div>
-            <p data-i18n="opt_imp_d">Permanent root-and-tooth replacement built to last.</p>
+            <p data-i18n="opt_imp_d">Permanent tooth replacement.</p>
             <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
 
@@ -501,7 +555,7 @@
               </span>
               <h3 data-i18n="opt_den_t">Dentures &amp; Partials</h3>
             </div>
-            <p data-i18n="opt_den_d">Natural-looking full or partial smile restoration.</p>
+            <p data-i18n="opt_den_d">Full or partial smile fit.</p>
             <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
 
@@ -512,18 +566,7 @@
               </span>
               <h3 data-i18n="opt_ext_t">Gentle Extractions</h3>
             </div>
-            <p data-i18n="opt_ext_d">Calm removal—including wisdom teeth—when needed.</p>
-            <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          </a>
-
-          <a class="option-card" href="#book" data-select-service="Emergency Toothache">
-            <div class="option-head">
-              <span class="option-icon" aria-hidden="true">
-                <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              </span>
-              <h3 data-i18n="opt_em_t">Same-Day Relief</h3>
-            </div>
-            <p data-i18n="opt_em_d">Fast exams for toothaches, swelling, and infections.</p>
+            <p data-i18n="opt_ext_d">Only when unsaveable.</p>
             <span class="option-link"><span data-i18n="opt_cta">Request visit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
         </div>
@@ -533,15 +576,15 @@
           <figure class="edu-figure">
             <img src="images/implant-model.jpg" width="1000" height="667" loading="lazy" alt="Anatomical dental implant cutaway model showing titanium root and custom crown beside natural teeth">
             <figcaption>
-              <strong data-i18n="edu_imp_t">Restoring Missing or Damaged Teeth</strong>
-              <span data-i18n="edu_imp_d">Crowns, implants, and dentures—tailored to your bite, budget, and timeline.</span>
+              <strong data-i18n="edu_imp_t">Implants, Crowns &amp; Dentures</strong>
+              <span data-i18n="edu_imp_d">Built for comfort, strength, and your budget.</span>
             </figcaption>
           </figure>
           <figure class="edu-figure">
             <img src="images/treatment-model.jpg" width="1000" height="667" loading="lazy" alt="Dentist in blue gloves demonstrating a clear tooth and root model to a patient">
             <figcaption>
-              <strong data-i18n="edu_mod_t">Clear Options Before We Start</strong>
-              <span data-i18n="edu_mod_d">We show you what is going on and walk through every option with zero pressure.</span>
+              <strong data-i18n="edu_mod_t">Clear Answers First</strong>
+              <span data-i18n="edu_mod_d">Every option explained before we begin.</span>
             </figcaption>
           </figure>
         </div>
@@ -567,7 +610,7 @@
       <div class="container">
         <div class="section-head">
           <h2 class="display-h2" data-i18n="srv_h2">Emergency &amp; restorative services</h2>
-          <p class="lead" data-i18n="srv_lead">Pick a category, choose from the menu, or swipe through treatments—no walls of text.</p>
+          <p class="lead" data-i18n="srv_lead">Tap a tab, pick from the menu, or swipe the cards.</p>
         </div>
 
         <div class="explorer-panel" id="serviceExplorer">
@@ -648,20 +691,19 @@
         <div class="care-split">
           <div class="care-text">
             <h2 class="display-h2 display-h2--light" data-i18n="care_h2">Real care by attentive hands</h2>
-            <p class="lead lead--light" data-i18n="care_lead">When you walk in with throbbing tooth pain, you want honest answers and gentle treatment—not a rushed sales pitch.</p>
-            <p class="prose prose--light" data-i18n="care_body">Every emergency visit is handled calmly and thoroughly, with magnifying surgical loupes for precision during delicate extractions, repairs, and restorative crown or implant follow-ups.</p>
+            <p class="lead lead--light" data-i18n="care_lead">Honest answers and gentle care—never a rushed sales pitch.</p>
             <ul class="care-highlights care-highlights--light">
               <li>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="care_h1">Clear options explained before any procedure begins</span>
+                <span data-i18n="care_h1">Clear plan &amp; price before we start</span>
               </li>
               <li>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="care_h2_pt">Gentle numbing and patient-paced emergency care</span>
+                <span data-i18n="care_h2_pt">Gentle numbing at your pace</span>
               </li>
               <li>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="care_h3">Bilingual support available in English and Spanish</span>
+                <span data-i18n="care_h3">English &amp; Spanish support</span>
               </li>
             </ul>
           </div>
@@ -686,7 +728,7 @@
 
         <div class="clinic-subhead clinic-subhead--light">
           <h3 class="display-h3" data-i18n="office_h3">Inside our Little Rock clinic</h3>
-          <p data-i18n="office_sub">Real photos of our Rodney Parham Rd location—tap any photo to enlarge.</p>
+          <p data-i18n="office_sub">Tap any photo to enlarge.</p>
         </div>
 
         <div class="office-grid office-grid--trio">
@@ -719,35 +761,35 @@
 
           <div>
             <h2 class="display-h2" data-i18n="why_h2">Dental care that fits real life</h2>
-            <p class="lead" style="margin-top:0.85rem;" data-i18n="why_lead">Dental emergencies and busy workweeks rarely line up with 9-to-5 office hours. Emergency Dental Arkansas is open when you actually need help.</p>
+            <p class="lead" style="margin-top:0.75rem;" data-i18n="why_lead">Open evenings &amp; weekends—when pain actually happens.</p>
 
             <div class="why-list">
               <div class="why-row">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                 <div>
                   <h3 data-i18n="why_1_t">Evening &amp; Weekend Hours</h3>
-                  <p data-i18n="why_1_d">Open Monday–Friday from 6 PM to 9 PM and all weekend from 8 AM to 7 PM so you never have to wait until Monday in pain.</p>
+                  <p data-i18n-html="why_1_d"><strong>Mon–Fri 6–9 PM</strong> · <strong>Sat–Sun 8 AM–7 PM</strong>.</p>
                 </div>
               </div>
               <div class="why-row">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                 <div>
-                  <h3 data-i18n="why_2_t">Transparent, Affordable Pricing</h3>
-                  <p data-i18n="why_2_d">No hidden fees. Competitive rates and flexible payment options designed for uninsured patients.</p>
+                  <h3 data-i18n="why_2_t">Upfront, Affordable Pricing</h3>
+                  <p data-i18n="why_2_d">No hidden fees. Payment options without insurance.</p>
                 </div>
               </div>
               <div class="why-row">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
                 <div>
-                  <h3 data-i18n="why_3_t">Same-Day Emergency Access</h3>
-                  <p data-i18n="why_3_d">Call or text 501-313-1616 between 8 AM and 8 PM any day and we will work to see you as quickly as possible.</p>
+                  <h3 data-i18n="why_3_t">Same-Day Access</h3>
+                  <p data-i18n-html="why_3_d">Call or text <strong>501-313-1616</strong> daily, <strong>8 AM–8 PM</strong>.</p>
                 </div>
               </div>
               <div class="why-row">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                 <div>
-                  <h3 data-i18n="why_4_t">Save First, Full-Service Care</h3>
-                  <p data-i18n="why_4_d">Root canals, crowns, implants, dentures, and gentle extractions—all under one Little Rock roof.</p>
+                  <h3 data-i18n="why_4_t">Save First, Full-Service</h3>
+                  <p data-i18n="why_4_d">Root canals, crowns, implants, dentures &amp; extractions.</p>
                 </div>
               </div>
             </div>
@@ -761,7 +803,7 @@
       <div class="container">
         <div class="section-head">
           <h2 class="display-h2" data-i18n="faq_h2">Common questions</h2>
-          <p class="lead" data-i18n="faq_lead">Straightforward answers about emergency visits, tooth extractions, dental implants, crowns, and scheduling in Little Rock.</p>
+          <p class="lead" data-i18n="faq_lead">Quick answers before you visit.</p>
         </div>
 
         <div class="faq-list">
@@ -770,7 +812,7 @@
               <span data-i18n="faq_1_q">Do I need an appointment for a dental emergency in Little Rock?</span>
               <svg class="icon faq-plus" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             </summary>
-            <div class="faq-answer"><p data-i18n="faq_1_a">Calling or texting 501-313-1616 during our scheduling hours (Monday–Sunday, 8:00 AM–8:00 PM) is the fastest way to secure a same-day slot and help us prepare for your situation. Same-day visits depend on daily availability.</p></div>
+            <div class="faq-answer"><p data-i18n="faq_1_a">Call or text 501-313-1616 daily (8 AM–8 PM) for the fastest same-day slot, based on availability.</p></div>
           </details>
 
           <details class="faq-item">
@@ -778,7 +820,7 @@
               <span data-i18n="faq_2_q">Do I always need an extraction, or can you save my tooth?</span>
               <svg class="icon faq-plus" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             </summary>
-            <div class="faq-answer"><p data-i18n="faq_2_a">Saving your natural tooth is always our first priority. Depending on your exam, we may recommend a root canal, crown, or repair. When a tooth cannot be saved, we handle gentle removal and walk you through implants or dentures.</p></div>
+            <div class="faq-answer"><p data-i18n="faq_2_a">No—saving your tooth comes first. We offer root canals, crowns, repairs, and only recommend extraction when necessary.</p></div>
           </details>
 
           <details class="faq-item">
@@ -786,7 +828,7 @@
               <span data-i18n="faq_3_q">What is the difference between Call Hours and Clinic Treatment Hours?</span>
               <svg class="icon faq-plus" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             </summary>
-            <div class="faq-answer"><p data-i18n="faq_3_a">Our phone and text scheduling line is open Monday through Sunday from 8:00 AM to 8:00 PM so you can book before evening or weekend clinic hours begin. In-office treatment hours are Monday–Friday from 6:00 PM to 9:00 PM, and Saturday–Sunday from 8:00 AM to 7:00 PM. Please call for holiday hours.</p></div>
+            <div class="faq-answer"><p data-i18n="faq_3_a">Call/text daily 8 AM–8 PM. Clinic treatment hours: Mon–Fri 6–9 PM &amp; Sat–Sun 8 AM–7 PM. Call for holidays.</p></div>
           </details>
 
           <details class="faq-item">
@@ -794,7 +836,7 @@
               <span data-i18n="faq_4_q">How much does an emergency extraction, implant, or crown cost without insurance?</span>
               <svg class="icon faq-plus" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             </summary>
-            <div class="faq-answer"><p data-i18n="faq_4_a">Exact fees depend on the tooth, X-ray findings, and procedure complexity. We review transparent upfront pricing and payment options with you after your exam and before any treatment starts—never surprise bills.</p></div>
+            <div class="faq-answer"><p data-i18n="faq_4_a">We share clear upfront pricing and payment options after your exam—before any treatment begins.</p></div>
           </details>
 
           <details class="faq-item">
@@ -822,7 +864,7 @@
         <div class="book-grid">
           <div class="book-info">
             <h2 class="display-h2" data-i18n="book_h2">Need relief tonight? Call or book now.</h2>
-            <p class="lead" data-i18n="book_lead">Fill out the appointment request form and we will contact you promptly to confirm your time. For immediate pain or same-day emergencies, calling or texting is fastest.</p>
+            <p class="lead" data-i18n="book_lead">Request a time below—or call/text 501-313-1616 for the fastest relief.</p>
 
             <a class="big-phone" href="tel:5013131616">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>

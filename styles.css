@@ -315,10 +315,16 @@ h1, h2, h3, h4 {
 /* ============================================================
    Top Signal Bar (Clinic Hours & Live Status)
    ============================================================ */
+.btn-lg {
+  min-height: 58px;
+  padding: 0.95rem 1.85rem;
+  font-size: 1.1rem;
+}
+
 .topbar {
   background: var(--navy);
   color: var(--white);
-  font-size: 0.86rem;
+  font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   border-bottom: 2px solid var(--red);
@@ -603,18 +609,44 @@ h1, h2, h3, h4 {
 }
 
 /* ============================================================
-   Hero — Enamel Wayfinding
+   Hero — Enamel Wayfinding (Layered Navy Architectural Field)
    ============================================================ */
 .hero {
-  background: var(--white);
-  padding-top: clamp(2.25rem, 4.4vw, 3.6rem);
-  padding-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  position: relative;
+  overflow: hidden;
+  background-color: #eaedf3;
+  background-image:
+    linear-gradient(rgba(0, 18, 56, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 18, 56, 0.045) 1px, transparent 1px),
+    linear-gradient(155deg, #f5f7fa 0%, #e6ecf4 55%, #d9e2ee 100%);
+  background-size: 44px 44px, 44px 44px, 100% 100%;
+  padding-top: clamp(2rem, 4vw, 3.2rem);
+  padding-bottom: clamp(2.25rem, 4.2vw, 3.25rem);
+  border-bottom: 1px solid var(--rule);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44%;
+  height: 78%;
+  background: linear-gradient(145deg, rgba(0, 18, 56, 0.08) 0%, rgba(26, 45, 82, 0.16) 100%);
+  clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-  gap: clamp(2rem, 4.2vw, 3.5rem);
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(2rem, 4vw, 3.25rem);
   align-items: center;
 }
 
@@ -622,40 +654,44 @@ h1, h2, h3, h4 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.35rem;
+  gap: 1.25rem;
+}
+
+.hero-lead {
+  font-size: clamp(1.16rem, 1.65vw, 1.38rem);
+  font-weight: 500;
+  color: var(--ink);
+  max-width: 40ch;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.9rem;
-  padding-top: 0.35rem;
+  padding-top: 0.25rem;
 }
 
-.hero-hours-note {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem 1.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--rule);
-  width: 100%;
-  max-width: 580px;
-  font-size: 0.92rem;
-  color: var(--ink-muted);
+.hero-trust {
+  margin: 0.1rem 0 0;
+  font-size: 0.98rem;
+  color: var(--ink-secondary);
 }
 
-.hero-hours-note strong {
+.hero-trust strong {
   color: var(--navy);
-  font-variant-numeric: tabular-nums;
 }
 
-/* Signature Pain -> Smile photo pair */
+/* Signature Pain -> Smile photo pair (Bigger & Bolder) */
 .hero-pair {
   position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.85rem;
+  gap: 1rem;
   align-items: stretch;
+  padding: 0.65rem;
+  background: var(--navy-mid);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-dark);
 }
 
 .pair-tile {
@@ -663,27 +699,27 @@ h1, h2, h3, h4 {
   margin: 0;
   overflow: hidden;
   background: var(--navy);
-  border: 1px solid var(--rule);
+  border: 2px solid rgba(255, 255, 255, 0.9);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 3 / 3.9;
+  min-height: 360px;
 }
 
 .pair-tile img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 20%;
   transition: transform 600ms var(--ease-out);
 }
 
 .pair-tile--pain img {
-  filter: saturate(0.74) contrast(1.03);
+  filter: saturate(0.76) contrast(1.04);
 }
 
 .pair-tile--smile img {
   object-position: center 14%;
-  filter: saturate(1.05) brightness(1.02);
+  filter: saturate(1.06) brightness(1.02);
 }
 
 .pair-tile:hover img {
@@ -693,27 +729,28 @@ h1, h2, h3, h4 {
 .pair-tile figcaption {
   position: absolute;
   inset: auto 0 0 0;
-  padding: 2.25rem 1rem 0.95rem;
-  background: linear-gradient(180deg, rgba(0, 18, 56, 0) 0%, rgba(0, 18, 56, 0.86) 62%, rgba(0, 18, 56, 0.95) 100%);
+  padding: 2.3rem 1.05rem 0.95rem;
+  background: linear-gradient(180deg, rgba(0, 18, 56, 0) 0%, rgba(0, 18, 56, 0.88) 62%, rgba(0, 18, 56, 0.96) 100%);
   color: var(--white);
   display: flex;
   flex-direction: column;
-  gap: 0.18rem;
+  gap: 0.14rem;
 }
 
 .pair-tile figcaption strong {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(1.3rem, 1.9vw, 1.65rem);
-  line-height: 1;
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  line-height: 0.98;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 
 .pair-tile figcaption span {
-  font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.88);
-  line-height: 1.3;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.25;
 }
 
 .pair-bridge {
@@ -722,75 +759,140 @@ h1, h2, h3, h4 {
   top: 50%;
   transform: translate(-50%, -50%);
   z-index: 3;
-  width: 46px;
-  height: 46px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
-  background: var(--navy-mid);
+  background: var(--navy);
   color: var(--white);
   border: 3px solid var(--white);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
+.pair-bridge .icon {
+  width: 22px;
+  height: 22px;
+}
+
 /* ============================================================
-   Wayfinding Index Band (Directly under hero)
+   Big Easy-to-Read Hours Strip Right Under Hero
+   ============================================================ */
+.hours-strip {
+  margin-top: clamp(1.65rem, 3vw, 2.4rem);
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr 1.1fr;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-dark);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hours-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.18rem;
+  padding: 1.2rem 1.4rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hours-cell:last-child {
+  border-right: 0;
+}
+
+.hours-cell--status {
+  background: var(--navy-mid);
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.status-pill--light {
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 0.74rem;
+}
+
+.hours-cell strong {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.55rem, 2.35vw, 2.15rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+.hours-cell > span:not(.status-pill) {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+/* ============================================================
+   4 Big Symptom & Service Quick-Cards (Under Hours Strip)
    ============================================================ */
 .wayfinding-band {
-  margin-top: clamp(2rem, 3.8vw, 3rem);
-  border-top: 2px solid var(--navy);
-  border-bottom: 1px solid var(--rule);
-  background: var(--white);
+  margin-top: 1rem;
+  background: transparent;
+  border: 0;
 }
 
 .wayfinding-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.95rem;
 }
 
 .wayfinding-item {
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
-  padding: 1.4rem 1.4rem 1.45rem 0;
-  margin-right: 1.4rem;
-  border-right: 1px solid var(--rule-light);
+  gap: 0.35rem;
+  padding: 1.25rem 1.35rem;
+  background: var(--white);
+  border: 1.5px solid var(--rule);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
   text-decoration: none;
   color: inherit;
-  transition: background-color 180ms var(--ease-out);
+  transition: transform 180ms var(--ease-out), border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
 }
 
-.wayfinding-item:last-child {
-  border-right: 0;
-  margin-right: 0;
-  padding-right: 0;
+.wayfinding-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--navy);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.12);
 }
 
 .wayfinding-tag {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--red);
 }
 
 .wayfinding-title {
+  font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.12rem;
+  font-size: 1.48rem;
+  line-height: 1.04;
+  text-transform: uppercase;
   color: var(--navy);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .wayfinding-item p {
   margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.45;
-  color: var(--ink-muted);
+  font-size: 0.94rem;
+  line-height: 1.38;
+  color: var(--ink-secondary);
 }
 
 .wayfinding-item:hover .wayfinding-title {
@@ -1012,9 +1114,9 @@ h1, h2, h3, h4 {
 
 .review-slide p {
   margin: 0;
-  font-size: 0.98rem;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.93);
+  font-size: 1.04rem;
+  line-height: 1.56;
+  color: rgba(255, 255, 255, 0.95);
   flex: 1;
 }
 
@@ -1236,8 +1338,8 @@ h1, h2, h3, h4 {
 
 .options-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.15rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
 }
 
 .option-card {
@@ -1479,10 +1581,10 @@ h1, h2, h3, h4 {
 }
 
 .spotlight-copy p {
-  margin: 0 0 1.15rem;
-  font-size: 1rem;
-  line-height: 1.55;
-  color: var(--ink-secondary);
+  margin: 0 0 1.2rem;
+  font-size: 1.08rem;
+  line-height: 1.52;
+  color: var(--ink);
   max-width: 58ch;
 }
 
@@ -2033,8 +2135,8 @@ h1, h2, h3, h4 {
 }
 
 .hours-table td {
-  padding: 0.35rem 0;
-  font-size: 0.96rem;
+  padding: 0.42rem 0;
+  font-size: 1.08rem;
   color: var(--white);
 }
 
@@ -2397,18 +2499,28 @@ h1, h2, h3, h4 {
     border-top: 1px solid var(--rule);
   }
 
-  .wayfinding-grid {
+  .hero::after {
+    display: none;
+  }
+
+  .pair-tile {
+    min-height: 310px;
+  }
+
+  .hours-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .wayfinding-item:nth-child(2n) {
+  .hours-cell:nth-child(2n) {
     border-right: 0;
-    margin-right: 0;
-    padding-right: 0;
   }
 
-  .wayfinding-item:nth-child(-n+2) {
-    border-bottom: 1px solid var(--rule-light);
+  .hours-cell:nth-child(-n+2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .wayfinding-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .compare-body,
@@ -2530,22 +2642,34 @@ h1, h2, h3, h4 {
     height: 36px;
   }
 
+  .topbar-addr {
+    display: none;
+  }
+
+  .pair-tile {
+    min-height: 220px;
+    aspect-ratio: 3 / 3.8;
+  }
+
+  .hours-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hours-cell {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 0.95rem 1.2rem;
+  }
+
+  .hours-cell:last-child {
+    border-bottom: 0;
+  }
+
   .wayfinding-grid,
   .compare-facts,
   .form-row,
   .working-pair {
     grid-template-columns: 1fr;
-  }
-
-  .wayfinding-item {
-    border-right: 0;
-    border-bottom: 1px solid var(--rule-light);
-    margin-right: 0;
-    padding: 1.1rem 0;
-  }
-
-  .wayfinding-item:last-child {
-    border-bottom: 0;
   }
 
   .office-shot--wait,
